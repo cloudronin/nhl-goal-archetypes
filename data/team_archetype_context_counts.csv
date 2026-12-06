@@ -1,0 +1,2241 @@
+Team,Archetype,GF,GA,Net,Context
+ANA,Empty net,15,19,-4,All goals
+ANA,Long-range shot,29,41,-12,All goals
+ANA,"Netward advance, goalie central",39,62,-23,All goals
+ANA,"Netward advance, goalie wide",64,55,9,All goals
+ANA,Short finish after puck moved back,51,49,2,All goals
+ANA,Tracking insufficient or ambiguous,13,20,-7,All goals
+ANA,Wide lateral movement,54,42,12,All goals
+BOS,Empty net,15,11,4,All goals
+BOS,Long-range shot,35,38,-3,All goals
+BOS,"Netward advance, goalie central",44,65,-21,All goals
+BOS,"Netward advance, goalie wide",54,38,16,All goals
+BOS,Short finish after puck moved back,43,44,-1,All goals
+BOS,Tracking insufficient or ambiguous,24,19,5,All goals
+BOS,Wide lateral movement,53,32,21,All goals
+BUF,Empty net,27,19,8,All goals
+BUF,Long-range shot,34,25,9,All goals
+BUF,"Netward advance, goalie central",54,39,15,All goals
+BUF,"Netward advance, goalie wide",62,59,3,All goals
+BUF,Short finish after puck moved back,40,36,4,All goals
+BUF,Tracking insufficient or ambiguous,19,22,-3,All goals
+BUF,Wide lateral movement,47,40,7,All goals
+CAR,Empty net,17,13,4,All goals
+CAR,Long-range shot,40,21,19,All goals
+CAR,"Netward advance, goalie central",56,59,-3,All goals
+CAR,"Netward advance, goalie wide",52,47,5,All goals
+CAR,Short finish after puck moved back,41,36,5,All goals
+CAR,Tracking insufficient or ambiguous,29,25,4,All goals
+CAR,Wide lateral movement,56,35,21,All goals
+CBJ,Empty net,16,14,2,All goals
+CBJ,Long-range shot,32,48,-16,All goals
+CBJ,"Netward advance, goalie central",53,57,-4,All goals
+CBJ,"Netward advance, goalie wide",57,38,19,All goals
+CBJ,Short finish after puck moved back,39,47,-8,All goals
+CBJ,Tracking insufficient or ambiguous,17,12,5,All goals
+CBJ,Wide lateral movement,32,35,-3,All goals
+CGY,Empty net,13,20,-7,All goals
+CGY,Long-range shot,28,26,2,All goals
+CGY,"Netward advance, goalie central",54,46,8,All goals
+CGY,"Netward advance, goalie wide",49,58,-9,All goals
+CGY,Short finish after puck moved back,28,42,-14,All goals
+CGY,Tracking insufficient or ambiguous,12,17,-5,All goals
+CGY,Wide lateral movement,24,47,-23,All goals
+CHI,Empty net,9,15,-6,All goals
+CHI,Long-range shot,21,26,-5,All goals
+CHI,"Netward advance, goalie central",44,46,-2,All goals
+CHI,"Netward advance, goalie wide",41,61,-20,All goals
+CHI,Short finish after puck moved back,43,41,2,All goals
+CHI,Tracking insufficient or ambiguous,17,26,-9,All goals
+CHI,Wide lateral movement,35,55,-20,All goals
+COL,Empty net,23,13,10,All goals
+COL,Long-range shot,52,21,31,All goals
+COL,"Netward advance, goalie central",60,31,29,All goals
+COL,"Netward advance, goalie wide",50,56,-6,All goals
+COL,Short finish after puck moved back,41,31,10,All goals
+COL,Tracking insufficient or ambiguous,15,20,-5,All goals
+COL,Wide lateral movement,57,25,32,All goals
+DAL,Empty net,11,13,-2,All goals
+DAL,Long-range shot,25,27,-2,All goals
+DAL,"Netward advance, goalie central",68,40,28,All goals
+DAL,"Netward advance, goalie wide",58,55,3,All goals
+DAL,Short finish after puck moved back,55,25,30,All goals
+DAL,Tracking insufficient or ambiguous,26,22,4,All goals
+DAL,Wide lateral movement,30,40,-10,All goals
+DET,Empty net,21,17,4,All goals
+DET,Long-range shot,33,35,-2,All goals
+DET,"Netward advance, goalie central",46,49,-3,All goals
+DET,"Netward advance, goalie wide",47,44,3,All goals
+DET,Short finish after puck moved back,44,50,-6,All goals
+DET,Tracking insufficient or ambiguous,17,14,3,All goals
+DET,Wide lateral movement,31,45,-14,All goals
+EDM,Empty net,17,11,6,All goals
+EDM,Long-range shot,36,28,8,All goals
+EDM,"Netward advance, goalie central",61,56,5,All goals
+EDM,"Netward advance, goalie wide",51,61,-10,All goals
+EDM,Short finish after puck moved back,46,50,-4,All goals
+EDM,Tracking insufficient or ambiguous,30,20,10,All goals
+EDM,Wide lateral movement,41,39,2,All goals
+FLA,Empty net,14,23,-9,All goals
+FLA,Long-range shot,29,32,-3,All goals
+FLA,"Netward advance, goalie central",48,62,-14,All goals
+FLA,"Netward advance, goalie wide",49,36,13,All goals
+FLA,Short finish after puck moved back,60,50,10,All goals
+FLA,Tracking insufficient or ambiguous,17,24,-7,All goals
+FLA,Wide lateral movement,29,47,-18,All goals
+LAK,Empty net,10,14,-4,All goals
+LAK,Long-range shot,27,31,-4,All goals
+LAK,"Netward advance, goalie central",46,41,5,All goals
+LAK,"Netward advance, goalie wide",46,47,-1,All goals
+LAK,Short finish after puck moved back,35,54,-19,All goals
+LAK,Tracking insufficient or ambiguous,18,19,-1,All goals
+LAK,Wide lateral movement,38,32,6,All goals
+MIN,Empty net,18,15,3,All goals
+MIN,Long-range shot,29,30,-1,All goals
+MIN,"Netward advance, goalie central",48,38,10,All goals
+MIN,"Netward advance, goalie wide",61,46,15,All goals
+MIN,Short finish after puck moved back,41,46,-5,All goals
+MIN,Tracking insufficient or ambiguous,26,19,7,All goals
+MIN,Wide lateral movement,45,41,4,All goals
+MTL,Empty net,15,12,3,All goals
+MTL,Long-range shot,47,32,15,All goals
+MTL,"Netward advance, goalie central",53,54,-1,All goals
+MTL,"Netward advance, goalie wide",64,50,14,All goals
+MTL,Short finish after puck moved back,39,43,-4,All goals
+MTL,Tracking insufficient or ambiguous,25,31,-6,All goals
+MTL,Wide lateral movement,36,29,7,All goals
+NJD,Empty net,18,15,3,All goals
+NJD,Long-range shot,22,33,-11,All goals
+NJD,"Netward advance, goalie central",46,56,-10,All goals
+NJD,"Netward advance, goalie wide",49,47,2,All goals
+NJD,Short finish after puck moved back,35,44,-9,All goals
+NJD,Tracking insufficient or ambiguous,24,26,-2,All goals
+NJD,Wide lateral movement,32,32,0,All goals
+NSH,Empty net,16,19,-3,All goals
+NSH,Long-range shot,37,40,-3,All goals
+NSH,"Netward advance, goalie central",44,54,-10,All goals
+NSH,"Netward advance, goalie wide",48,58,-10,All goals
+NSH,Short finish after puck moved back,50,36,14,All goals
+NSH,Tracking insufficient or ambiguous,24,20,4,All goals
+NSH,Wide lateral movement,23,40,-17,All goals
+NYI,Empty net,7,14,-7,All goals
+NYI,Long-range shot,39,25,14,All goals
+NYI,"Netward advance, goalie central",34,44,-10,All goals
+NYI,"Netward advance, goalie wide",54,47,7,All goals
+NYI,Short finish after puck moved back,29,46,-17,All goals
+NYI,Tracking insufficient or ambiguous,24,22,2,All goals
+NYI,Wide lateral movement,42,38,4,All goals
+NYR,Empty net,12,25,-13,All goals
+NYR,Long-range shot,39,27,12,All goals
+NYR,"Netward advance, goalie central",46,43,3,All goals
+NYR,"Netward advance, goalie wide",39,51,-12,All goals
+NYR,Short finish after puck moved back,35,48,-13,All goals
+NYR,Tracking insufficient or ambiguous,19,21,-2,All goals
+NYR,Wide lateral movement,45,34,11,All goals
+OTT,Empty net,19,9,10,All goals
+OTT,Long-range shot,40,30,10,All goals
+OTT,"Netward advance, goalie central",53,48,5,All goals
+OTT,"Netward advance, goalie wide",41,57,-16,All goals
+OTT,Short finish after puck moved back,51,46,5,All goals
+OTT,Tracking insufficient or ambiguous,26,16,10,All goals
+OTT,Wide lateral movement,45,39,6,All goals
+PHI,Empty net,21,13,8,All goals
+PHI,Long-range shot,27,41,-14,All goals
+PHI,"Netward advance, goalie central",43,48,-5,All goals
+PHI,"Netward advance, goalie wide",48,39,9,All goals
+PHI,Short finish after puck moved back,44,46,-2,All goals
+PHI,Tracking insufficient or ambiguous,23,18,5,All goals
+PHI,Wide lateral movement,34,34,0,All goals
+PIT,Empty net,16,15,1,All goals
+PIT,Long-range shot,41,38,3,All goals
+PIT,"Netward advance, goalie central",64,59,5,All goals
+PIT,"Netward advance, goalie wide",57,46,11,All goals
+PIT,Short finish after puck moved back,49,33,16,All goals
+PIT,Tracking insufficient or ambiguous,19,28,-9,All goals
+PIT,Wide lateral movement,44,39,5,All goals
+SEA,Empty net,17,23,-6,All goals
+SEA,Long-range shot,34,28,6,All goals
+SEA,"Netward advance, goalie central",43,49,-6,All goals
+SEA,"Netward advance, goalie wide",42,54,-12,All goals
+SEA,Short finish after puck moved back,34,46,-12,All goals
+SEA,Tracking insufficient or ambiguous,13,8,5,All goals
+SEA,Wide lateral movement,41,49,-8,All goals
+SJS,Empty net,12,18,-6,All goals
+SJS,Long-range shot,31,45,-14,All goals
+SJS,"Netward advance, goalie central",59,52,7,All goals
+SJS,"Netward advance, goalie wide",36,62,-26,All goals
+SJS,Short finish after puck moved back,51,44,7,All goals
+SJS,Tracking insufficient or ambiguous,24,19,5,All goals
+SJS,Wide lateral movement,36,50,-14,All goals
+STL,Empty net,13,12,1,All goals
+STL,Long-range shot,25,30,-5,All goals
+STL,"Netward advance, goalie central",41,51,-10,All goals
+STL,"Netward advance, goalie wide",44,63,-19,All goals
+STL,Short finish after puck moved back,47,42,5,All goals
+STL,Tracking insufficient or ambiguous,19,14,5,All goals
+STL,Wide lateral movement,41,42,-1,All goals
+TBL,Empty net,23,15,8,All goals
+TBL,Long-range shot,33,30,3,All goals
+TBL,"Netward advance, goalie central",61,45,16,All goals
+TBL,"Netward advance, goalie wide",42,54,-12,All goals
+TBL,Short finish after puck moved back,53,32,21,All goals
+TBL,Tracking insufficient or ambiguous,18,15,3,All goals
+TBL,Wide lateral movement,56,38,18,All goals
+TOR,Empty net,19,23,-4,All goals
+TOR,Long-range shot,31,38,-7,All goals
+TOR,"Netward advance, goalie central",51,63,-12,All goals
+TOR,"Netward advance, goalie wide",51,52,-1,All goals
+TOR,Short finish after puck moved back,55,42,13,All goals
+TOR,Tracking insufficient or ambiguous,15,25,-10,All goals
+TOR,Wide lateral movement,30,52,-22,All goals
+UTA,Empty net,19,12,7,All goals
+UTA,Long-range shot,25,24,1,All goals
+UTA,"Netward advance, goalie central",51,50,1,All goals
+UTA,"Netward advance, goalie wide",55,44,11,All goals
+UTA,Short finish after puck moved back,44,47,-3,All goals
+UTA,Tracking insufficient or ambiguous,25,21,4,All goals
+UTA,Wide lateral movement,49,42,7,All goals
+VAN,Empty net,8,24,-16,All goals
+VAN,Long-range shot,21,35,-14,All goals
+VAN,"Netward advance, goalie central",56,50,6,All goals
+VAN,"Netward advance, goalie wide",41,65,-24,All goals
+VAN,Short finish after puck moved back,39,61,-22,All goals
+VAN,Tracking insufficient or ambiguous,18,28,-10,All goals
+VAN,Wide lateral movement,27,51,-24,All goals
+VGK,Empty net,9,11,-2,All goals
+VGK,Long-range shot,24,33,-9,All goals
+VGK,"Netward advance, goalie central",60,45,15,All goals
+VGK,"Netward advance, goalie wide",50,39,11,All goals
+VGK,Short finish after puck moved back,50,36,14,All goals
+VGK,Tracking insufficient or ambiguous,29,30,-1,All goals
+VGK,Wide lateral movement,42,48,-6,All goals
+WPG,Empty net,13,14,-1,All goals
+WPG,Long-range shot,29,43,-14,All goals
+WPG,"Netward advance, goalie central",46,57,-11,All goals
+WPG,"Netward advance, goalie wide",50,44,6,All goals
+WPG,Short finish after puck moved back,35,45,-10,All goals
+WPG,Tracking insufficient or ambiguous,13,19,-6,All goals
+WPG,Wide lateral movement,43,34,9,All goals
+WSH,Empty net,25,17,8,All goals
+WSH,Long-range shot,41,35,6,All goals
+WSH,"Netward advance, goalie central",48,61,-13,All goals
+WSH,"Netward advance, goalie wide",43,22,21,All goals
+WSH,Short finish after puck moved back,36,45,-9,All goals
+WSH,Tracking insufficient or ambiguous,27,25,2,All goals
+WSH,Wide lateral movement,41,33,8,All goals
+ANA,Empty net,0,0,0,Power play
+ANA,Long-range shot,11,13,-2,Power play
+ANA,"Netward advance, goalie central",6,14,-8,Power play
+ANA,"Netward advance, goalie wide",10,8,2,Power play
+ANA,Short finish after puck moved back,8,13,-5,Power play
+ANA,Tracking insufficient or ambiguous,2,5,-3,Power play
+ANA,Wide lateral movement,12,8,4,Power play
+BOS,Empty net,1,1,0,Power play
+BOS,Long-range shot,13,10,3,Power play
+BOS,"Netward advance, goalie central",7,14,-7,Power play
+BOS,"Netward advance, goalie wide",8,11,-3,Power play
+BOS,Short finish after puck moved back,8,11,-3,Power play
+BOS,Tracking insufficient or ambiguous,6,6,0,Power play
+BOS,Wide lateral movement,12,11,1,Power play
+BUF,Empty net,0,0,0,Power play
+BUF,Long-range shot,6,9,-3,Power play
+BUF,"Netward advance, goalie central",11,2,9,Power play
+BUF,"Netward advance, goalie wide",6,7,-1,Power play
+BUF,Short finish after puck moved back,11,9,2,Power play
+BUF,Tracking insufficient or ambiguous,5,4,1,Power play
+BUF,Wide lateral movement,9,11,-2,Power play
+CAR,Empty net,1,0,1,Power play
+CAR,Long-range shot,15,6,9,Power play
+CAR,"Netward advance, goalie central",7,15,-8,Power play
+CAR,"Netward advance, goalie wide",4,5,-1,Power play
+CAR,Short finish after puck moved back,10,4,6,Power play
+CAR,Tracking insufficient or ambiguous,7,4,3,Power play
+CAR,Wide lateral movement,16,11,5,Power play
+CBJ,Empty net,0,0,0,Power play
+CBJ,Long-range shot,7,13,-6,Power play
+CBJ,"Netward advance, goalie central",8,17,-9,Power play
+CBJ,"Netward advance, goalie wide",7,3,4,Power play
+CBJ,Short finish after puck moved back,8,10,-2,Power play
+CBJ,Tracking insufficient or ambiguous,1,3,-2,Power play
+CBJ,Wide lateral movement,7,7,0,Power play
+CGY,Empty net,0,0,0,Power play
+CGY,Long-range shot,7,8,-1,Power play
+CGY,"Netward advance, goalie central",12,8,4,Power play
+CGY,"Netward advance, goalie wide",6,11,-5,Power play
+CGY,Short finish after puck moved back,5,7,-2,Power play
+CGY,Tracking insufficient or ambiguous,0,4,-4,Power play
+CGY,Wide lateral movement,7,10,-3,Power play
+CHI,Empty net,0,0,0,Power play
+CHI,Long-range shot,6,4,2,Power play
+CHI,"Netward advance, goalie central",4,7,-3,Power play
+CHI,"Netward advance, goalie wide",8,7,1,Power play
+CHI,Short finish after puck moved back,9,8,1,Power play
+CHI,Tracking insufficient or ambiguous,3,4,-1,Power play
+CHI,Wide lateral movement,10,9,1,Power play
+COL,Empty net,1,0,1,Power play
+COL,Long-range shot,12,5,7,Power play
+COL,"Netward advance, goalie central",12,6,6,Power play
+COL,"Netward advance, goalie wide",7,6,1,Power play
+COL,Short finish after puck moved back,4,6,-2,Power play
+COL,Tracking insufficient or ambiguous,2,4,-2,Power play
+COL,Wide lateral movement,7,9,-2,Power play
+DAL,Empty net,0,0,0,Power play
+DAL,Long-range shot,5,6,-1,Power play
+DAL,"Netward advance, goalie central",22,7,15,Power play
+DAL,"Netward advance, goalie wide",17,12,5,Power play
+DAL,Short finish after puck moved back,13,9,4,Power play
+DAL,Tracking insufficient or ambiguous,5,6,-1,Power play
+DAL,Wide lateral movement,9,9,0,Power play
+DET,Empty net,0,0,0,Power play
+DET,Long-range shot,8,9,-1,Power play
+DET,"Netward advance, goalie central",9,9,0,Power play
+DET,"Netward advance, goalie wide",10,10,0,Power play
+DET,Short finish after puck moved back,11,9,2,Power play
+DET,Tracking insufficient or ambiguous,5,2,3,Power play
+DET,Wide lateral movement,13,9,4,Power play
+EDM,Empty net,0,0,0,Power play
+EDM,Long-range shot,9,7,2,Power play
+EDM,"Netward advance, goalie central",13,7,6,Power play
+EDM,"Netward advance, goalie wide",14,12,2,Power play
+EDM,Short finish after puck moved back,12,9,3,Power play
+EDM,Tracking insufficient or ambiguous,8,4,4,Power play
+EDM,Wide lateral movement,12,10,2,Power play
+FLA,Empty net,0,0,0,Power play
+FLA,Long-range shot,7,6,1,Power play
+FLA,"Netward advance, goalie central",11,12,-1,Power play
+FLA,"Netward advance, goalie wide",10,3,7,Power play
+FLA,Short finish after puck moved back,13,10,3,Power play
+FLA,Tracking insufficient or ambiguous,4,6,-2,Power play
+FLA,Wide lateral movement,7,15,-8,Power play
+LAK,Empty net,1,1,0,Power play
+LAK,Long-range shot,5,9,-4,Power play
+LAK,"Netward advance, goalie central",3,11,-8,Power play
+LAK,"Netward advance, goalie wide",6,10,-4,Power play
+LAK,Short finish after puck moved back,9,16,-7,Power play
+LAK,Tracking insufficient or ambiguous,3,5,-2,Power play
+LAK,Wide lateral movement,11,9,2,Power play
+MIN,Empty net,0,1,-1,Power play
+MIN,Long-range shot,6,5,1,Power play
+MIN,"Netward advance, goalie central",16,6,10,Power play
+MIN,"Netward advance, goalie wide",11,6,5,Power play
+MIN,Short finish after puck moved back,7,15,-8,Power play
+MIN,Tracking insufficient or ambiguous,8,1,7,Power play
+MIN,Wide lateral movement,17,9,8,Power play
+MTL,Empty net,0,0,0,Power play
+MTL,Long-range shot,9,13,-4,Power play
+MTL,"Netward advance, goalie central",10,8,2,Power play
+MTL,"Netward advance, goalie wide",11,11,0,Power play
+MTL,Short finish after puck moved back,10,6,4,Power play
+MTL,Tracking insufficient or ambiguous,4,8,-4,Power play
+MTL,Wide lateral movement,12,8,4,Power play
+NJD,Empty net,0,0,0,Power play
+NJD,Long-range shot,6,10,-4,Power play
+NJD,"Netward advance, goalie central",12,14,-2,Power play
+NJD,"Netward advance, goalie wide",7,2,5,Power play
+NJD,Short finish after puck moved back,6,5,1,Power play
+NJD,Tracking insufficient or ambiguous,7,5,2,Power play
+NJD,Wide lateral movement,7,7,0,Power play
+NSH,Empty net,0,0,0,Power play
+NSH,Long-range shot,13,9,4,Power play
+NSH,"Netward advance, goalie central",14,12,2,Power play
+NSH,"Netward advance, goalie wide",8,6,2,Power play
+NSH,Short finish after puck moved back,8,5,3,Power play
+NSH,Tracking insufficient or ambiguous,3,4,-1,Power play
+NSH,Wide lateral movement,9,9,0,Power play
+NYI,Empty net,0,0,0,Power play
+NYI,Long-range shot,9,7,2,Power play
+NYI,"Netward advance, goalie central",5,1,4,Power play
+NYI,"Netward advance, goalie wide",9,13,-4,Power play
+NYI,Short finish after puck moved back,7,7,0,Power play
+NYI,Tracking insufficient or ambiguous,3,4,-1,Power play
+NYI,Wide lateral movement,7,9,-2,Power play
+NYR,Empty net,0,0,0,Power play
+NYR,Long-range shot,13,6,7,Power play
+NYR,"Netward advance, goalie central",10,8,2,Power play
+NYR,"Netward advance, goalie wide",4,10,-6,Power play
+NYR,Short finish after puck moved back,8,12,-4,Power play
+NYR,Tracking insufficient or ambiguous,7,8,-1,Power play
+NYR,Wide lateral movement,11,6,5,Power play
+OTT,Empty net,0,1,-1,Power play
+OTT,Long-range shot,14,11,3,Power play
+OTT,"Netward advance, goalie central",14,8,6,Power play
+OTT,"Netward advance, goalie wide",8,13,-5,Power play
+OTT,Short finish after puck moved back,6,10,-4,Power play
+OTT,Tracking insufficient or ambiguous,6,3,3,Power play
+OTT,Wide lateral movement,15,11,4,Power play
+PHI,Empty net,0,0,0,Power play
+PHI,Long-range shot,4,14,-10,Power play
+PHI,"Netward advance, goalie central",9,11,-2,Power play
+PHI,"Netward advance, goalie wide",7,6,1,Power play
+PHI,Short finish after puck moved back,6,10,-4,Power play
+PHI,Tracking insufficient or ambiguous,6,5,1,Power play
+PHI,Wide lateral movement,5,9,-4,Power play
+PIT,Empty net,0,0,0,Power play
+PIT,Long-range shot,10,8,2,Power play
+PIT,"Netward advance, goalie central",8,10,-2,Power play
+PIT,"Netward advance, goalie wide",10,5,5,Power play
+PIT,Short finish after puck moved back,14,5,9,Power play
+PIT,Tracking insufficient or ambiguous,7,8,-1,Power play
+PIT,Wide lateral movement,7,8,-1,Power play
+SEA,Empty net,0,2,-2,Power play
+SEA,Long-range shot,9,11,-2,Power play
+SEA,"Netward advance, goalie central",8,11,-3,Power play
+SEA,"Netward advance, goalie wide",6,9,-3,Power play
+SEA,Short finish after puck moved back,6,10,-4,Power play
+SEA,Tracking insufficient or ambiguous,3,3,0,Power play
+SEA,Wide lateral movement,11,14,-3,Power play
+SJS,Empty net,0,0,0,Power play
+SJS,Long-range shot,11,11,0,Power play
+SJS,"Netward advance, goalie central",12,13,-1,Power play
+SJS,"Netward advance, goalie wide",6,8,-2,Power play
+SJS,Short finish after puck moved back,10,12,-2,Power play
+SJS,Tracking insufficient or ambiguous,4,4,0,Power play
+SJS,Wide lateral movement,11,10,1,Power play
+STL,Empty net,1,0,1,Power play
+STL,Long-range shot,9,8,1,Power play
+STL,"Netward advance, goalie central",4,12,-8,Power play
+STL,"Netward advance, goalie wide",3,8,-5,Power play
+STL,Short finish after puck moved back,6,7,-1,Power play
+STL,Tracking insufficient or ambiguous,5,3,2,Power play
+STL,Wide lateral movement,10,14,-4,Power play
+TBL,Empty net,1,0,1,Power play
+TBL,Long-range shot,10,7,3,Power play
+TBL,"Netward advance, goalie central",14,9,5,Power play
+TBL,"Netward advance, goalie wide",5,11,-6,Power play
+TBL,Short finish after puck moved back,5,6,-1,Power play
+TBL,Tracking insufficient or ambiguous,2,3,-1,Power play
+TBL,Wide lateral movement,14,9,5,Power play
+TOR,Empty net,1,0,1,Power play
+TOR,Long-range shot,7,8,-1,Power play
+TOR,"Netward advance, goalie central",6,9,-3,Power play
+TOR,"Netward advance, goalie wide",8,4,4,Power play
+TOR,Short finish after puck moved back,11,6,5,Power play
+TOR,Tracking insufficient or ambiguous,3,2,1,Power play
+TOR,Wide lateral movement,6,14,-8,Power play
+UTA,Empty net,0,0,0,Power play
+UTA,Long-range shot,6,10,-4,Power play
+UTA,"Netward advance, goalie central",9,11,-2,Power play
+UTA,"Netward advance, goalie wide",12,7,5,Power play
+UTA,Short finish after puck moved back,9,8,1,Power play
+UTA,Tracking insufficient or ambiguous,5,7,-2,Power play
+UTA,Wide lateral movement,5,11,-6,Power play
+VAN,Empty net,0,2,-2,Power play
+VAN,Long-range shot,8,9,-1,Power play
+VAN,"Netward advance, goalie central",12,11,1,Power play
+VAN,"Netward advance, goalie wide",7,15,-8,Power play
+VAN,Short finish after puck moved back,12,11,1,Power play
+VAN,Tracking insufficient or ambiguous,5,7,-2,Power play
+VAN,Wide lateral movement,7,10,-3,Power play
+VGK,Empty net,0,0,0,Power play
+VGK,Long-range shot,11,10,1,Power play
+VGK,"Netward advance, goalie central",13,7,6,Power play
+VGK,"Netward advance, goalie wide",4,3,1,Power play
+VGK,Short finish after puck moved back,12,9,3,Power play
+VGK,Tracking insufficient or ambiguous,9,2,7,Power play
+VGK,Wide lateral movement,9,7,2,Power play
+WPG,Empty net,0,0,0,Power play
+WPG,Long-range shot,6,14,-8,Power play
+WPG,"Netward advance, goalie central",9,12,-3,Power play
+WPG,"Netward advance, goalie wide",8,7,1,Power play
+WPG,Short finish after puck moved back,8,5,3,Power play
+WPG,Tracking insufficient or ambiguous,2,5,-3,Power play
+WPG,Wide lateral movement,9,8,1,Power play
+WSH,Empty net,1,0,1,Power play
+WSH,Long-range shot,15,11,4,Power play
+WSH,"Netward advance, goalie central",7,15,-8,Power play
+WSH,"Netward advance, goalie wide",5,3,2,Power play
+WSH,Short finish after puck moved back,3,5,-2,Power play
+WSH,Tracking insufficient or ambiguous,5,6,-1,Power play
+WSH,Wide lateral movement,7,10,-3,Power play
+ANA,Empty net,0,1,-1,Short handed
+ANA,Long-range shot,0,0,0,Short handed
+ANA,"Netward advance, goalie central",2,2,0,Short handed
+ANA,"Netward advance, goalie wide",4,1,3,Short handed
+ANA,Short finish after puck moved back,1,1,0,Short handed
+ANA,Tracking insufficient or ambiguous,0,0,0,Short handed
+ANA,Wide lateral movement,1,1,0,Short handed
+BOS,Empty net,0,0,0,Short handed
+BOS,Long-range shot,0,1,-1,Short handed
+BOS,"Netward advance, goalie central",2,5,-3,Short handed
+BOS,"Netward advance, goalie wide",0,1,-1,Short handed
+BOS,Short finish after puck moved back,0,0,0,Short handed
+BOS,Tracking insufficient or ambiguous,0,2,-2,Short handed
+BOS,Wide lateral movement,0,0,0,Short handed
+BUF,Empty net,1,1,0,Short handed
+BUF,Long-range shot,0,0,0,Short handed
+BUF,"Netward advance, goalie central",3,4,-1,Short handed
+BUF,"Netward advance, goalie wide",5,1,4,Short handed
+BUF,Short finish after puck moved back,2,0,2,Short handed
+BUF,Tracking insufficient or ambiguous,0,0,0,Short handed
+BUF,Wide lateral movement,0,0,0,Short handed
+CAR,Empty net,3,0,3,Short handed
+CAR,Long-range shot,0,0,0,Short handed
+CAR,"Netward advance, goalie central",3,0,3,Short handed
+CAR,"Netward advance, goalie wide",2,3,-1,Short handed
+CAR,Short finish after puck moved back,0,1,-1,Short handed
+CAR,Tracking insufficient or ambiguous,2,0,2,Short handed
+CAR,Wide lateral movement,2,0,2,Short handed
+CBJ,Empty net,0,2,-2,Short handed
+CBJ,Long-range shot,0,0,0,Short handed
+CBJ,"Netward advance, goalie central",3,0,3,Short handed
+CBJ,"Netward advance, goalie wide",2,1,1,Short handed
+CBJ,Short finish after puck moved back,0,1,-1,Short handed
+CBJ,Tracking insufficient or ambiguous,0,0,0,Short handed
+CBJ,Wide lateral movement,0,1,-1,Short handed
+CGY,Empty net,0,1,-1,Short handed
+CGY,Long-range shot,0,0,0,Short handed
+CGY,"Netward advance, goalie central",8,3,5,Short handed
+CGY,"Netward advance, goalie wide",1,0,1,Short handed
+CGY,Short finish after puck moved back,0,0,0,Short handed
+CGY,Tracking insufficient or ambiguous,0,0,0,Short handed
+CGY,Wide lateral movement,1,0,1,Short handed
+CHI,Empty net,1,1,0,Short handed
+CHI,Long-range shot,1,0,1,Short handed
+CHI,"Netward advance, goalie central",1,2,-1,Short handed
+CHI,"Netward advance, goalie wide",3,0,3,Short handed
+CHI,Short finish after puck moved back,0,0,0,Short handed
+CHI,Tracking insufficient or ambiguous,0,0,0,Short handed
+CHI,Wide lateral movement,0,0,0,Short handed
+COL,Empty net,0,2,-2,Short handed
+COL,Long-range shot,0,0,0,Short handed
+COL,"Netward advance, goalie central",1,4,-3,Short handed
+COL,"Netward advance, goalie wide",0,4,-4,Short handed
+COL,Short finish after puck moved back,0,0,0,Short handed
+COL,Tracking insufficient or ambiguous,0,2,-2,Short handed
+COL,Wide lateral movement,1,1,0,Short handed
+DAL,Empty net,0,0,0,Short handed
+DAL,Long-range shot,1,0,1,Short handed
+DAL,"Netward advance, goalie central",0,2,-2,Short handed
+DAL,"Netward advance, goalie wide",2,1,1,Short handed
+DAL,Short finish after puck moved back,1,0,1,Short handed
+DAL,Tracking insufficient or ambiguous,0,3,-3,Short handed
+DAL,Wide lateral movement,0,1,-1,Short handed
+DET,Empty net,0,0,0,Short handed
+DET,Long-range shot,0,0,0,Short handed
+DET,"Netward advance, goalie central",1,1,0,Short handed
+DET,"Netward advance, goalie wide",2,1,1,Short handed
+DET,Short finish after puck moved back,0,0,0,Short handed
+DET,Tracking insufficient or ambiguous,0,1,-1,Short handed
+DET,Wide lateral movement,0,1,-1,Short handed
+EDM,Empty net,1,1,0,Short handed
+EDM,Long-range shot,0,0,0,Short handed
+EDM,"Netward advance, goalie central",3,3,0,Short handed
+EDM,"Netward advance, goalie wide",0,2,-2,Short handed
+EDM,Short finish after puck moved back,1,1,0,Short handed
+EDM,Tracking insufficient or ambiguous,0,0,0,Short handed
+EDM,Wide lateral movement,1,0,1,Short handed
+FLA,Empty net,0,2,-2,Short handed
+FLA,Long-range shot,0,0,0,Short handed
+FLA,"Netward advance, goalie central",1,3,-2,Short handed
+FLA,"Netward advance, goalie wide",1,2,-1,Short handed
+FLA,Short finish after puck moved back,2,0,2,Short handed
+FLA,Tracking insufficient or ambiguous,2,0,2,Short handed
+FLA,Wide lateral movement,0,0,0,Short handed
+LAK,Empty net,1,1,0,Short handed
+LAK,Long-range shot,0,0,0,Short handed
+LAK,"Netward advance, goalie central",4,4,0,Short handed
+LAK,"Netward advance, goalie wide",1,1,0,Short handed
+LAK,Short finish after puck moved back,0,0,0,Short handed
+LAK,Tracking insufficient or ambiguous,1,1,0,Short handed
+LAK,Wide lateral movement,0,0,0,Short handed
+MIN,Empty net,1,0,1,Short handed
+MIN,Long-range shot,1,2,-1,Short handed
+MIN,"Netward advance, goalie central",1,2,-1,Short handed
+MIN,"Netward advance, goalie wide",2,0,2,Short handed
+MIN,Short finish after puck moved back,1,0,1,Short handed
+MIN,Tracking insufficient or ambiguous,0,0,0,Short handed
+MIN,Wide lateral movement,1,0,1,Short handed
+MTL,Empty net,3,0,3,Short handed
+MTL,Long-range shot,0,0,0,Short handed
+MTL,"Netward advance, goalie central",1,2,-1,Short handed
+MTL,"Netward advance, goalie wide",3,1,2,Short handed
+MTL,Short finish after puck moved back,0,0,0,Short handed
+MTL,Tracking insufficient or ambiguous,1,0,1,Short handed
+MTL,Wide lateral movement,0,1,-1,Short handed
+NJD,Empty net,1,2,-1,Short handed
+NJD,Long-range shot,0,0,0,Short handed
+NJD,"Netward advance, goalie central",4,2,2,Short handed
+NJD,"Netward advance, goalie wide",1,0,1,Short handed
+NJD,Short finish after puck moved back,0,0,0,Short handed
+NJD,Tracking insufficient or ambiguous,0,0,0,Short handed
+NJD,Wide lateral movement,1,0,1,Short handed
+NSH,Empty net,1,0,1,Short handed
+NSH,Long-range shot,0,0,0,Short handed
+NSH,"Netward advance, goalie central",4,0,4,Short handed
+NSH,"Netward advance, goalie wide",2,2,0,Short handed
+NSH,Short finish after puck moved back,0,0,0,Short handed
+NSH,Tracking insufficient or ambiguous,0,0,0,Short handed
+NSH,Wide lateral movement,1,0,1,Short handed
+NYI,Empty net,0,0,0,Short handed
+NYI,Long-range shot,0,0,0,Short handed
+NYI,"Netward advance, goalie central",4,4,0,Short handed
+NYI,"Netward advance, goalie wide",2,2,0,Short handed
+NYI,Short finish after puck moved back,1,0,1,Short handed
+NYI,Tracking insufficient or ambiguous,2,2,0,Short handed
+NYI,Wide lateral movement,0,1,-1,Short handed
+NYR,Empty net,1,1,0,Short handed
+NYR,Long-range shot,0,0,0,Short handed
+NYR,"Netward advance, goalie central",2,2,0,Short handed
+NYR,"Netward advance, goalie wide",3,4,-1,Short handed
+NYR,Short finish after puck moved back,0,1,-1,Short handed
+NYR,Tracking insufficient or ambiguous,0,1,-1,Short handed
+NYR,Wide lateral movement,0,0,0,Short handed
+OTT,Empty net,2,1,1,Short handed
+OTT,Long-range shot,0,0,0,Short handed
+OTT,"Netward advance, goalie central",3,3,0,Short handed
+OTT,"Netward advance, goalie wide",1,1,0,Short handed
+OTT,Short finish after puck moved back,0,1,-1,Short handed
+OTT,Tracking insufficient or ambiguous,1,0,1,Short handed
+OTT,Wide lateral movement,1,0,1,Short handed
+PHI,Empty net,1,2,-1,Short handed
+PHI,Long-range shot,1,0,1,Short handed
+PHI,"Netward advance, goalie central",4,1,3,Short handed
+PHI,"Netward advance, goalie wide",0,4,-4,Short handed
+PHI,Short finish after puck moved back,0,2,-2,Short handed
+PHI,Tracking insufficient or ambiguous,1,0,1,Short handed
+PHI,Wide lateral movement,0,0,0,Short handed
+PIT,Empty net,2,0,2,Short handed
+PIT,Long-range shot,0,0,0,Short handed
+PIT,"Netward advance, goalie central",2,6,-4,Short handed
+PIT,"Netward advance, goalie wide",2,3,-1,Short handed
+PIT,Short finish after puck moved back,0,1,-1,Short handed
+PIT,Tracking insufficient or ambiguous,0,1,-1,Short handed
+PIT,Wide lateral movement,0,0,0,Short handed
+SEA,Empty net,1,0,1,Short handed
+SEA,Long-range shot,0,0,0,Short handed
+SEA,"Netward advance, goalie central",0,5,-5,Short handed
+SEA,"Netward advance, goalie wide",0,1,-1,Short handed
+SEA,Short finish after puck moved back,0,0,0,Short handed
+SEA,Tracking insufficient or ambiguous,0,0,0,Short handed
+SEA,Wide lateral movement,1,1,0,Short handed
+SJS,Empty net,0,1,-1,Short handed
+SJS,Long-range shot,0,0,0,Short handed
+SJS,"Netward advance, goalie central",2,3,-1,Short handed
+SJS,"Netward advance, goalie wide",0,2,-2,Short handed
+SJS,Short finish after puck moved back,0,0,0,Short handed
+SJS,Tracking insufficient or ambiguous,1,1,0,Short handed
+SJS,Wide lateral movement,0,1,-1,Short handed
+STL,Empty net,1,0,1,Short handed
+STL,Long-range shot,0,0,0,Short handed
+STL,"Netward advance, goalie central",2,1,1,Short handed
+STL,"Netward advance, goalie wide",1,1,0,Short handed
+STL,Short finish after puck moved back,1,0,1,Short handed
+STL,Tracking insufficient or ambiguous,1,0,1,Short handed
+STL,Wide lateral movement,0,2,-2,Short handed
+TBL,Empty net,1,2,-1,Short handed
+TBL,Long-range shot,0,0,0,Short handed
+TBL,"Netward advance, goalie central",2,1,1,Short handed
+TBL,"Netward advance, goalie wide",3,3,0,Short handed
+TBL,Short finish after puck moved back,0,0,0,Short handed
+TBL,Tracking insufficient or ambiguous,0,0,0,Short handed
+TBL,Wide lateral movement,0,0,0,Short handed
+TOR,Empty net,0,0,0,Short handed
+TOR,Long-range shot,1,0,1,Short handed
+TOR,"Netward advance, goalie central",3,3,0,Short handed
+TOR,"Netward advance, goalie wide",2,2,0,Short handed
+TOR,Short finish after puck moved back,0,1,-1,Short handed
+TOR,Tracking insufficient or ambiguous,0,1,-1,Short handed
+TOR,Wide lateral movement,0,0,0,Short handed
+UTA,Empty net,2,0,2,Short handed
+UTA,Long-range shot,0,1,-1,Short handed
+UTA,"Netward advance, goalie central",2,0,2,Short handed
+UTA,"Netward advance, goalie wide",1,1,0,Short handed
+UTA,Short finish after puck moved back,0,0,0,Short handed
+UTA,Tracking insufficient or ambiguous,2,0,2,Short handed
+UTA,Wide lateral movement,1,1,0,Short handed
+VAN,Empty net,2,3,-1,Short handed
+VAN,Long-range shot,0,0,0,Short handed
+VAN,"Netward advance, goalie central",3,1,2,Short handed
+VAN,"Netward advance, goalie wide",2,2,0,Short handed
+VAN,Short finish after puck moved back,1,0,1,Short handed
+VAN,Tracking insufficient or ambiguous,1,0,1,Short handed
+VAN,Wide lateral movement,0,0,0,Short handed
+VGK,Empty net,0,1,-1,Short handed
+VGK,Long-range shot,0,0,0,Short handed
+VGK,"Netward advance, goalie central",3,4,-1,Short handed
+VGK,"Netward advance, goalie wide",1,1,0,Short handed
+VGK,Short finish after puck moved back,1,0,1,Short handed
+VGK,Tracking insufficient or ambiguous,0,0,0,Short handed
+VGK,Wide lateral movement,1,0,1,Short handed
+WPG,Empty net,0,1,-1,Short handed
+WPG,Long-range shot,0,1,-1,Short handed
+WPG,"Netward advance, goalie central",2,2,0,Short handed
+WPG,"Netward advance, goalie wide",2,1,1,Short handed
+WPG,Short finish after puck moved back,0,0,0,Short handed
+WPG,Tracking insufficient or ambiguous,1,0,1,Short handed
+WPG,Wide lateral movement,0,0,0,Short handed
+WSH,Empty net,1,1,0,Short handed
+WSH,Long-range shot,0,0,0,Short handed
+WSH,"Netward advance, goalie central",2,3,-1,Short handed
+WSH,"Netward advance, goalie wide",1,3,-2,Short handed
+WSH,Short finish after puck moved back,0,2,-2,Short handed
+WSH,Tracking insufficient or ambiguous,0,1,-1,Short handed
+WSH,Wide lateral movement,0,1,-1,Short handed
+ANA,Empty net,15,19,-4,Into empty net
+ANA,Long-range shot,0,0,0,Into empty net
+ANA,"Netward advance, goalie central",0,0,0,Into empty net
+ANA,"Netward advance, goalie wide",0,0,0,Into empty net
+ANA,Short finish after puck moved back,0,0,0,Into empty net
+ANA,Tracking insufficient or ambiguous,0,0,0,Into empty net
+ANA,Wide lateral movement,0,0,0,Into empty net
+BOS,Empty net,15,11,4,Into empty net
+BOS,Long-range shot,0,0,0,Into empty net
+BOS,"Netward advance, goalie central",0,0,0,Into empty net
+BOS,"Netward advance, goalie wide",0,0,0,Into empty net
+BOS,Short finish after puck moved back,0,0,0,Into empty net
+BOS,Tracking insufficient or ambiguous,0,0,0,Into empty net
+BOS,Wide lateral movement,0,0,0,Into empty net
+BUF,Empty net,27,19,8,Into empty net
+BUF,Long-range shot,0,0,0,Into empty net
+BUF,"Netward advance, goalie central",0,0,0,Into empty net
+BUF,"Netward advance, goalie wide",0,0,0,Into empty net
+BUF,Short finish after puck moved back,0,0,0,Into empty net
+BUF,Tracking insufficient or ambiguous,0,0,0,Into empty net
+BUF,Wide lateral movement,0,0,0,Into empty net
+CAR,Empty net,17,13,4,Into empty net
+CAR,Long-range shot,0,0,0,Into empty net
+CAR,"Netward advance, goalie central",0,0,0,Into empty net
+CAR,"Netward advance, goalie wide",0,0,0,Into empty net
+CAR,Short finish after puck moved back,0,0,0,Into empty net
+CAR,Tracking insufficient or ambiguous,0,0,0,Into empty net
+CAR,Wide lateral movement,0,0,0,Into empty net
+CBJ,Empty net,16,14,2,Into empty net
+CBJ,Long-range shot,0,0,0,Into empty net
+CBJ,"Netward advance, goalie central",0,0,0,Into empty net
+CBJ,"Netward advance, goalie wide",0,0,0,Into empty net
+CBJ,Short finish after puck moved back,0,0,0,Into empty net
+CBJ,Tracking insufficient or ambiguous,0,0,0,Into empty net
+CBJ,Wide lateral movement,0,0,0,Into empty net
+CGY,Empty net,13,20,-7,Into empty net
+CGY,Long-range shot,0,0,0,Into empty net
+CGY,"Netward advance, goalie central",0,0,0,Into empty net
+CGY,"Netward advance, goalie wide",0,0,0,Into empty net
+CGY,Short finish after puck moved back,0,0,0,Into empty net
+CGY,Tracking insufficient or ambiguous,0,0,0,Into empty net
+CGY,Wide lateral movement,0,0,0,Into empty net
+CHI,Empty net,9,15,-6,Into empty net
+CHI,Long-range shot,0,0,0,Into empty net
+CHI,"Netward advance, goalie central",0,0,0,Into empty net
+CHI,"Netward advance, goalie wide",0,0,0,Into empty net
+CHI,Short finish after puck moved back,0,0,0,Into empty net
+CHI,Tracking insufficient or ambiguous,0,0,0,Into empty net
+CHI,Wide lateral movement,0,0,0,Into empty net
+COL,Empty net,23,13,10,Into empty net
+COL,Long-range shot,0,0,0,Into empty net
+COL,"Netward advance, goalie central",0,0,0,Into empty net
+COL,"Netward advance, goalie wide",0,0,0,Into empty net
+COL,Short finish after puck moved back,0,0,0,Into empty net
+COL,Tracking insufficient or ambiguous,0,0,0,Into empty net
+COL,Wide lateral movement,0,0,0,Into empty net
+DAL,Empty net,11,13,-2,Into empty net
+DAL,Long-range shot,0,0,0,Into empty net
+DAL,"Netward advance, goalie central",0,0,0,Into empty net
+DAL,"Netward advance, goalie wide",0,0,0,Into empty net
+DAL,Short finish after puck moved back,0,0,0,Into empty net
+DAL,Tracking insufficient or ambiguous,0,0,0,Into empty net
+DAL,Wide lateral movement,0,0,0,Into empty net
+DET,Empty net,21,17,4,Into empty net
+DET,Long-range shot,0,0,0,Into empty net
+DET,"Netward advance, goalie central",0,0,0,Into empty net
+DET,"Netward advance, goalie wide",0,0,0,Into empty net
+DET,Short finish after puck moved back,0,0,0,Into empty net
+DET,Tracking insufficient or ambiguous,0,0,0,Into empty net
+DET,Wide lateral movement,0,0,0,Into empty net
+EDM,Empty net,17,11,6,Into empty net
+EDM,Long-range shot,0,0,0,Into empty net
+EDM,"Netward advance, goalie central",0,0,0,Into empty net
+EDM,"Netward advance, goalie wide",0,0,0,Into empty net
+EDM,Short finish after puck moved back,0,0,0,Into empty net
+EDM,Tracking insufficient or ambiguous,0,0,0,Into empty net
+EDM,Wide lateral movement,0,0,0,Into empty net
+FLA,Empty net,14,23,-9,Into empty net
+FLA,Long-range shot,0,0,0,Into empty net
+FLA,"Netward advance, goalie central",0,0,0,Into empty net
+FLA,"Netward advance, goalie wide",0,0,0,Into empty net
+FLA,Short finish after puck moved back,0,0,0,Into empty net
+FLA,Tracking insufficient or ambiguous,0,0,0,Into empty net
+FLA,Wide lateral movement,0,0,0,Into empty net
+LAK,Empty net,10,14,-4,Into empty net
+LAK,Long-range shot,0,0,0,Into empty net
+LAK,"Netward advance, goalie central",0,0,0,Into empty net
+LAK,"Netward advance, goalie wide",0,0,0,Into empty net
+LAK,Short finish after puck moved back,0,0,0,Into empty net
+LAK,Tracking insufficient or ambiguous,0,0,0,Into empty net
+LAK,Wide lateral movement,0,0,0,Into empty net
+MIN,Empty net,18,15,3,Into empty net
+MIN,Long-range shot,0,0,0,Into empty net
+MIN,"Netward advance, goalie central",0,0,0,Into empty net
+MIN,"Netward advance, goalie wide",0,0,0,Into empty net
+MIN,Short finish after puck moved back,0,0,0,Into empty net
+MIN,Tracking insufficient or ambiguous,0,0,0,Into empty net
+MIN,Wide lateral movement,0,0,0,Into empty net
+MTL,Empty net,15,12,3,Into empty net
+MTL,Long-range shot,0,0,0,Into empty net
+MTL,"Netward advance, goalie central",0,0,0,Into empty net
+MTL,"Netward advance, goalie wide",0,0,0,Into empty net
+MTL,Short finish after puck moved back,0,0,0,Into empty net
+MTL,Tracking insufficient or ambiguous,0,0,0,Into empty net
+MTL,Wide lateral movement,0,0,0,Into empty net
+NJD,Empty net,18,15,3,Into empty net
+NJD,Long-range shot,0,0,0,Into empty net
+NJD,"Netward advance, goalie central",0,0,0,Into empty net
+NJD,"Netward advance, goalie wide",0,0,0,Into empty net
+NJD,Short finish after puck moved back,0,0,0,Into empty net
+NJD,Tracking insufficient or ambiguous,0,0,0,Into empty net
+NJD,Wide lateral movement,0,0,0,Into empty net
+NSH,Empty net,16,19,-3,Into empty net
+NSH,Long-range shot,0,0,0,Into empty net
+NSH,"Netward advance, goalie central",0,0,0,Into empty net
+NSH,"Netward advance, goalie wide",0,0,0,Into empty net
+NSH,Short finish after puck moved back,0,0,0,Into empty net
+NSH,Tracking insufficient or ambiguous,0,0,0,Into empty net
+NSH,Wide lateral movement,0,0,0,Into empty net
+NYI,Empty net,7,14,-7,Into empty net
+NYI,Long-range shot,0,0,0,Into empty net
+NYI,"Netward advance, goalie central",0,0,0,Into empty net
+NYI,"Netward advance, goalie wide",0,0,0,Into empty net
+NYI,Short finish after puck moved back,0,0,0,Into empty net
+NYI,Tracking insufficient or ambiguous,0,0,0,Into empty net
+NYI,Wide lateral movement,0,0,0,Into empty net
+NYR,Empty net,12,25,-13,Into empty net
+NYR,Long-range shot,0,0,0,Into empty net
+NYR,"Netward advance, goalie central",0,0,0,Into empty net
+NYR,"Netward advance, goalie wide",0,0,0,Into empty net
+NYR,Short finish after puck moved back,0,0,0,Into empty net
+NYR,Tracking insufficient or ambiguous,0,0,0,Into empty net
+NYR,Wide lateral movement,0,0,0,Into empty net
+OTT,Empty net,19,9,10,Into empty net
+OTT,Long-range shot,0,0,0,Into empty net
+OTT,"Netward advance, goalie central",0,0,0,Into empty net
+OTT,"Netward advance, goalie wide",0,0,0,Into empty net
+OTT,Short finish after puck moved back,0,0,0,Into empty net
+OTT,Tracking insufficient or ambiguous,0,0,0,Into empty net
+OTT,Wide lateral movement,0,0,0,Into empty net
+PHI,Empty net,21,13,8,Into empty net
+PHI,Long-range shot,0,0,0,Into empty net
+PHI,"Netward advance, goalie central",0,0,0,Into empty net
+PHI,"Netward advance, goalie wide",0,0,0,Into empty net
+PHI,Short finish after puck moved back,0,0,0,Into empty net
+PHI,Tracking insufficient or ambiguous,0,0,0,Into empty net
+PHI,Wide lateral movement,0,0,0,Into empty net
+PIT,Empty net,16,15,1,Into empty net
+PIT,Long-range shot,0,0,0,Into empty net
+PIT,"Netward advance, goalie central",0,0,0,Into empty net
+PIT,"Netward advance, goalie wide",0,0,0,Into empty net
+PIT,Short finish after puck moved back,0,0,0,Into empty net
+PIT,Tracking insufficient or ambiguous,0,0,0,Into empty net
+PIT,Wide lateral movement,0,0,0,Into empty net
+SEA,Empty net,17,23,-6,Into empty net
+SEA,Long-range shot,0,0,0,Into empty net
+SEA,"Netward advance, goalie central",0,0,0,Into empty net
+SEA,"Netward advance, goalie wide",0,0,0,Into empty net
+SEA,Short finish after puck moved back,0,0,0,Into empty net
+SEA,Tracking insufficient or ambiguous,0,0,0,Into empty net
+SEA,Wide lateral movement,0,0,0,Into empty net
+SJS,Empty net,12,18,-6,Into empty net
+SJS,Long-range shot,0,0,0,Into empty net
+SJS,"Netward advance, goalie central",0,0,0,Into empty net
+SJS,"Netward advance, goalie wide",0,0,0,Into empty net
+SJS,Short finish after puck moved back,0,0,0,Into empty net
+SJS,Tracking insufficient or ambiguous,0,0,0,Into empty net
+SJS,Wide lateral movement,0,0,0,Into empty net
+STL,Empty net,13,12,1,Into empty net
+STL,Long-range shot,0,0,0,Into empty net
+STL,"Netward advance, goalie central",0,0,0,Into empty net
+STL,"Netward advance, goalie wide",0,0,0,Into empty net
+STL,Short finish after puck moved back,0,0,0,Into empty net
+STL,Tracking insufficient or ambiguous,0,0,0,Into empty net
+STL,Wide lateral movement,0,0,0,Into empty net
+TBL,Empty net,23,15,8,Into empty net
+TBL,Long-range shot,0,0,0,Into empty net
+TBL,"Netward advance, goalie central",0,0,0,Into empty net
+TBL,"Netward advance, goalie wide",0,0,0,Into empty net
+TBL,Short finish after puck moved back,0,0,0,Into empty net
+TBL,Tracking insufficient or ambiguous,0,0,0,Into empty net
+TBL,Wide lateral movement,0,0,0,Into empty net
+TOR,Empty net,19,23,-4,Into empty net
+TOR,Long-range shot,0,0,0,Into empty net
+TOR,"Netward advance, goalie central",0,0,0,Into empty net
+TOR,"Netward advance, goalie wide",0,0,0,Into empty net
+TOR,Short finish after puck moved back,0,0,0,Into empty net
+TOR,Tracking insufficient or ambiguous,0,0,0,Into empty net
+TOR,Wide lateral movement,0,0,0,Into empty net
+UTA,Empty net,19,12,7,Into empty net
+UTA,Long-range shot,0,0,0,Into empty net
+UTA,"Netward advance, goalie central",0,0,0,Into empty net
+UTA,"Netward advance, goalie wide",0,0,0,Into empty net
+UTA,Short finish after puck moved back,0,0,0,Into empty net
+UTA,Tracking insufficient or ambiguous,0,0,0,Into empty net
+UTA,Wide lateral movement,0,0,0,Into empty net
+VAN,Empty net,8,24,-16,Into empty net
+VAN,Long-range shot,0,0,0,Into empty net
+VAN,"Netward advance, goalie central",0,0,0,Into empty net
+VAN,"Netward advance, goalie wide",0,0,0,Into empty net
+VAN,Short finish after puck moved back,0,0,0,Into empty net
+VAN,Tracking insufficient or ambiguous,0,0,0,Into empty net
+VAN,Wide lateral movement,0,0,0,Into empty net
+VGK,Empty net,9,11,-2,Into empty net
+VGK,Long-range shot,0,0,0,Into empty net
+VGK,"Netward advance, goalie central",0,0,0,Into empty net
+VGK,"Netward advance, goalie wide",0,0,0,Into empty net
+VGK,Short finish after puck moved back,0,0,0,Into empty net
+VGK,Tracking insufficient or ambiguous,0,0,0,Into empty net
+VGK,Wide lateral movement,0,0,0,Into empty net
+WPG,Empty net,13,14,-1,Into empty net
+WPG,Long-range shot,0,0,0,Into empty net
+WPG,"Netward advance, goalie central",0,0,0,Into empty net
+WPG,"Netward advance, goalie wide",0,0,0,Into empty net
+WPG,Short finish after puck moved back,0,0,0,Into empty net
+WPG,Tracking insufficient or ambiguous,0,0,0,Into empty net
+WPG,Wide lateral movement,0,0,0,Into empty net
+WSH,Empty net,25,17,8,Into empty net
+WSH,Long-range shot,0,0,0,Into empty net
+WSH,"Netward advance, goalie central",0,0,0,Into empty net
+WSH,"Netward advance, goalie wide",0,0,0,Into empty net
+WSH,Short finish after puck moved back,0,0,0,Into empty net
+WSH,Tracking insufficient or ambiguous,0,0,0,Into empty net
+WSH,Wide lateral movement,0,0,0,Into empty net
+ANA,Empty net,0,0,0,Own goalie pulled
+ANA,Long-range shot,1,1,0,Own goalie pulled
+ANA,"Netward advance, goalie central",3,0,3,Own goalie pulled
+ANA,"Netward advance, goalie wide",3,0,3,Own goalie pulled
+ANA,Short finish after puck moved back,2,5,-3,Own goalie pulled
+ANA,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+ANA,Wide lateral movement,4,2,2,Own goalie pulled
+BOS,Empty net,0,0,0,Own goalie pulled
+BOS,Long-range shot,1,2,-1,Own goalie pulled
+BOS,"Netward advance, goalie central",1,1,0,Own goalie pulled
+BOS,"Netward advance, goalie wide",1,1,0,Own goalie pulled
+BOS,Short finish after puck moved back,1,1,0,Own goalie pulled
+BOS,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+BOS,Wide lateral movement,0,1,-1,Own goalie pulled
+BUF,Empty net,0,0,0,Own goalie pulled
+BUF,Long-range shot,0,2,-2,Own goalie pulled
+BUF,"Netward advance, goalie central",1,1,0,Own goalie pulled
+BUF,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+BUF,Short finish after puck moved back,1,2,-1,Own goalie pulled
+BUF,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+BUF,Wide lateral movement,1,3,-2,Own goalie pulled
+CAR,Empty net,0,0,0,Own goalie pulled
+CAR,Long-range shot,3,1,2,Own goalie pulled
+CAR,"Netward advance, goalie central",4,0,4,Own goalie pulled
+CAR,"Netward advance, goalie wide",1,2,-1,Own goalie pulled
+CAR,Short finish after puck moved back,0,2,-2,Own goalie pulled
+CAR,Tracking insufficient or ambiguous,2,0,2,Own goalie pulled
+CAR,Wide lateral movement,0,3,-3,Own goalie pulled
+CBJ,Empty net,0,0,0,Own goalie pulled
+CBJ,Long-range shot,1,3,-2,Own goalie pulled
+CBJ,"Netward advance, goalie central",1,2,-1,Own goalie pulled
+CBJ,"Netward advance, goalie wide",0,2,-2,Own goalie pulled
+CBJ,Short finish after puck moved back,0,1,-1,Own goalie pulled
+CBJ,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+CBJ,Wide lateral movement,0,2,-2,Own goalie pulled
+CGY,Empty net,0,0,0,Own goalie pulled
+CGY,Long-range shot,0,0,0,Own goalie pulled
+CGY,"Netward advance, goalie central",1,2,-1,Own goalie pulled
+CGY,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+CGY,Short finish after puck moved back,1,0,1,Own goalie pulled
+CGY,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+CGY,Wide lateral movement,1,1,0,Own goalie pulled
+CHI,Empty net,0,0,0,Own goalie pulled
+CHI,Long-range shot,1,1,0,Own goalie pulled
+CHI,"Netward advance, goalie central",0,1,-1,Own goalie pulled
+CHI,"Netward advance, goalie wide",0,2,-2,Own goalie pulled
+CHI,Short finish after puck moved back,0,0,0,Own goalie pulled
+CHI,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+CHI,Wide lateral movement,0,2,-2,Own goalie pulled
+COL,Empty net,0,0,0,Own goalie pulled
+COL,Long-range shot,1,1,0,Own goalie pulled
+COL,"Netward advance, goalie central",0,0,0,Own goalie pulled
+COL,"Netward advance, goalie wide",0,0,0,Own goalie pulled
+COL,Short finish after puck moved back,2,1,1,Own goalie pulled
+COL,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+COL,Wide lateral movement,4,0,4,Own goalie pulled
+DAL,Empty net,0,0,0,Own goalie pulled
+DAL,Long-range shot,1,5,-4,Own goalie pulled
+DAL,"Netward advance, goalie central",0,0,0,Own goalie pulled
+DAL,"Netward advance, goalie wide",2,0,2,Own goalie pulled
+DAL,Short finish after puck moved back,3,1,2,Own goalie pulled
+DAL,Tracking insufficient or ambiguous,3,0,3,Own goalie pulled
+DAL,Wide lateral movement,1,1,0,Own goalie pulled
+DET,Empty net,0,0,0,Own goalie pulled
+DET,Long-range shot,1,2,-1,Own goalie pulled
+DET,"Netward advance, goalie central",1,2,-1,Own goalie pulled
+DET,"Netward advance, goalie wide",1,0,1,Own goalie pulled
+DET,Short finish after puck moved back,1,0,1,Own goalie pulled
+DET,Tracking insufficient or ambiguous,0,3,-3,Own goalie pulled
+DET,Wide lateral movement,2,0,2,Own goalie pulled
+EDM,Empty net,0,0,0,Own goalie pulled
+EDM,Long-range shot,2,2,0,Own goalie pulled
+EDM,"Netward advance, goalie central",2,1,1,Own goalie pulled
+EDM,"Netward advance, goalie wide",1,0,1,Own goalie pulled
+EDM,Short finish after puck moved back,0,0,0,Own goalie pulled
+EDM,Tracking insufficient or ambiguous,1,0,1,Own goalie pulled
+EDM,Wide lateral movement,2,0,2,Own goalie pulled
+FLA,Empty net,0,0,0,Own goalie pulled
+FLA,Long-range shot,3,2,1,Own goalie pulled
+FLA,"Netward advance, goalie central",0,0,0,Own goalie pulled
+FLA,"Netward advance, goalie wide",3,2,1,Own goalie pulled
+FLA,Short finish after puck moved back,1,1,0,Own goalie pulled
+FLA,Tracking insufficient or ambiguous,1,2,-1,Own goalie pulled
+FLA,Wide lateral movement,1,0,1,Own goalie pulled
+LAK,Empty net,0,0,0,Own goalie pulled
+LAK,Long-range shot,1,1,0,Own goalie pulled
+LAK,"Netward advance, goalie central",2,2,0,Own goalie pulled
+LAK,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+LAK,Short finish after puck moved back,0,3,-3,Own goalie pulled
+LAK,Tracking insufficient or ambiguous,2,0,2,Own goalie pulled
+LAK,Wide lateral movement,2,1,1,Own goalie pulled
+MIN,Empty net,0,0,0,Own goalie pulled
+MIN,Long-range shot,1,1,0,Own goalie pulled
+MIN,"Netward advance, goalie central",3,2,1,Own goalie pulled
+MIN,"Netward advance, goalie wide",0,0,0,Own goalie pulled
+MIN,Short finish after puck moved back,1,0,1,Own goalie pulled
+MIN,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+MIN,Wide lateral movement,0,2,-2,Own goalie pulled
+MTL,Empty net,0,0,0,Own goalie pulled
+MTL,Long-range shot,4,3,1,Own goalie pulled
+MTL,"Netward advance, goalie central",0,3,-3,Own goalie pulled
+MTL,"Netward advance, goalie wide",2,1,1,Own goalie pulled
+MTL,Short finish after puck moved back,2,0,2,Own goalie pulled
+MTL,Tracking insufficient or ambiguous,0,4,-4,Own goalie pulled
+MTL,Wide lateral movement,1,4,-3,Own goalie pulled
+NJD,Empty net,0,0,0,Own goalie pulled
+NJD,Long-range shot,3,0,3,Own goalie pulled
+NJD,"Netward advance, goalie central",3,3,0,Own goalie pulled
+NJD,"Netward advance, goalie wide",1,1,0,Own goalie pulled
+NJD,Short finish after puck moved back,1,0,1,Own goalie pulled
+NJD,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+NJD,Wide lateral movement,2,2,0,Own goalie pulled
+NSH,Empty net,0,0,0,Own goalie pulled
+NSH,Long-range shot,1,2,-1,Own goalie pulled
+NSH,"Netward advance, goalie central",1,2,-1,Own goalie pulled
+NSH,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+NSH,Short finish after puck moved back,1,0,1,Own goalie pulled
+NSH,Tracking insufficient or ambiguous,2,2,0,Own goalie pulled
+NSH,Wide lateral movement,1,3,-2,Own goalie pulled
+NYI,Empty net,0,0,0,Own goalie pulled
+NYI,Long-range shot,4,3,1,Own goalie pulled
+NYI,"Netward advance, goalie central",2,2,0,Own goalie pulled
+NYI,"Netward advance, goalie wide",3,0,3,Own goalie pulled
+NYI,Short finish after puck moved back,0,2,-2,Own goalie pulled
+NYI,Tracking insufficient or ambiguous,3,1,2,Own goalie pulled
+NYI,Wide lateral movement,4,0,4,Own goalie pulled
+NYR,Empty net,0,0,0,Own goalie pulled
+NYR,Long-range shot,2,0,2,Own goalie pulled
+NYR,"Netward advance, goalie central",1,1,0,Own goalie pulled
+NYR,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+NYR,Short finish after puck moved back,0,0,0,Own goalie pulled
+NYR,Tracking insufficient or ambiguous,1,0,1,Own goalie pulled
+NYR,Wide lateral movement,3,0,3,Own goalie pulled
+OTT,Empty net,0,0,0,Own goalie pulled
+OTT,Long-range shot,3,0,3,Own goalie pulled
+OTT,"Netward advance, goalie central",1,1,0,Own goalie pulled
+OTT,"Netward advance, goalie wide",0,0,0,Own goalie pulled
+OTT,Short finish after puck moved back,0,1,-1,Own goalie pulled
+OTT,Tracking insufficient or ambiguous,1,0,1,Own goalie pulled
+OTT,Wide lateral movement,1,2,-1,Own goalie pulled
+PHI,Empty net,0,0,0,Own goalie pulled
+PHI,Long-range shot,2,1,1,Own goalie pulled
+PHI,"Netward advance, goalie central",0,0,0,Own goalie pulled
+PHI,"Netward advance, goalie wide",1,1,0,Own goalie pulled
+PHI,Short finish after puck moved back,0,1,-1,Own goalie pulled
+PHI,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+PHI,Wide lateral movement,3,0,3,Own goalie pulled
+PIT,Empty net,0,0,0,Own goalie pulled
+PIT,Long-range shot,2,3,-1,Own goalie pulled
+PIT,"Netward advance, goalie central",2,2,0,Own goalie pulled
+PIT,"Netward advance, goalie wide",1,1,0,Own goalie pulled
+PIT,Short finish after puck moved back,2,2,0,Own goalie pulled
+PIT,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+PIT,Wide lateral movement,3,1,2,Own goalie pulled
+SEA,Empty net,0,0,0,Own goalie pulled
+SEA,Long-range shot,1,1,0,Own goalie pulled
+SEA,"Netward advance, goalie central",0,1,-1,Own goalie pulled
+SEA,"Netward advance, goalie wide",0,0,0,Own goalie pulled
+SEA,Short finish after puck moved back,3,0,3,Own goalie pulled
+SEA,Tracking insufficient or ambiguous,1,0,1,Own goalie pulled
+SEA,Wide lateral movement,0,0,0,Own goalie pulled
+SJS,Empty net,0,0,0,Own goalie pulled
+SJS,Long-range shot,3,3,0,Own goalie pulled
+SJS,"Netward advance, goalie central",1,2,-1,Own goalie pulled
+SJS,"Netward advance, goalie wide",1,2,-1,Own goalie pulled
+SJS,Short finish after puck moved back,0,0,0,Own goalie pulled
+SJS,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+SJS,Wide lateral movement,1,1,0,Own goalie pulled
+STL,Empty net,0,0,0,Own goalie pulled
+STL,Long-range shot,0,2,-2,Own goalie pulled
+STL,"Netward advance, goalie central",1,1,0,Own goalie pulled
+STL,"Netward advance, goalie wide",2,1,1,Own goalie pulled
+STL,Short finish after puck moved back,3,0,3,Own goalie pulled
+STL,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+STL,Wide lateral movement,0,1,-1,Own goalie pulled
+TBL,Empty net,0,0,0,Own goalie pulled
+TBL,Long-range shot,2,2,0,Own goalie pulled
+TBL,"Netward advance, goalie central",0,0,0,Own goalie pulled
+TBL,"Netward advance, goalie wide",0,1,-1,Own goalie pulled
+TBL,Short finish after puck moved back,0,1,-1,Own goalie pulled
+TBL,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+TBL,Wide lateral movement,4,2,2,Own goalie pulled
+TOR,Empty net,0,0,0,Own goalie pulled
+TOR,Long-range shot,2,1,1,Own goalie pulled
+TOR,"Netward advance, goalie central",0,1,-1,Own goalie pulled
+TOR,"Netward advance, goalie wide",0,0,0,Own goalie pulled
+TOR,Short finish after puck moved back,0,1,-1,Own goalie pulled
+TOR,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+TOR,Wide lateral movement,1,1,0,Own goalie pulled
+UTA,Empty net,0,0,0,Own goalie pulled
+UTA,Long-range shot,0,1,-1,Own goalie pulled
+UTA,"Netward advance, goalie central",0,1,-1,Own goalie pulled
+UTA,"Netward advance, goalie wide",0,2,-2,Own goalie pulled
+UTA,Short finish after puck moved back,0,1,-1,Own goalie pulled
+UTA,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+UTA,Wide lateral movement,0,0,0,Own goalie pulled
+VAN,Empty net,0,0,0,Own goalie pulled
+VAN,Long-range shot,1,1,0,Own goalie pulled
+VAN,"Netward advance, goalie central",3,1,2,Own goalie pulled
+VAN,"Netward advance, goalie wide",1,2,-1,Own goalie pulled
+VAN,Short finish after puck moved back,1,2,-1,Own goalie pulled
+VAN,Tracking insufficient or ambiguous,0,1,-1,Own goalie pulled
+VAN,Wide lateral movement,1,0,1,Own goalie pulled
+VGK,Empty net,0,0,0,Own goalie pulled
+VGK,Long-range shot,1,2,-1,Own goalie pulled
+VGK,"Netward advance, goalie central",4,0,4,Own goalie pulled
+VGK,"Netward advance, goalie wide",2,0,2,Own goalie pulled
+VGK,Short finish after puck moved back,2,0,2,Own goalie pulled
+VGK,Tracking insufficient or ambiguous,1,0,1,Own goalie pulled
+VGK,Wide lateral movement,0,4,-4,Own goalie pulled
+WPG,Empty net,0,0,0,Own goalie pulled
+WPG,Long-range shot,1,2,-1,Own goalie pulled
+WPG,"Netward advance, goalie central",2,3,-1,Own goalie pulled
+WPG,"Netward advance, goalie wide",1,0,1,Own goalie pulled
+WPG,Short finish after puck moved back,1,1,0,Own goalie pulled
+WPG,Tracking insufficient or ambiguous,1,1,0,Own goalie pulled
+WPG,Wide lateral movement,0,4,-4,Own goalie pulled
+WSH,Empty net,0,0,0,Own goalie pulled
+WSH,Long-range shot,3,1,2,Own goalie pulled
+WSH,"Netward advance, goalie central",0,2,-2,Own goalie pulled
+WSH,"Netward advance, goalie wide",1,2,-1,Own goalie pulled
+WSH,Short finish after puck moved back,0,0,0,Own goalie pulled
+WSH,Tracking insufficient or ambiguous,0,0,0,Own goalie pulled
+WSH,Wide lateral movement,1,1,0,Own goalie pulled
+ANA,Empty net,2,2,0,Within 10s of draw
+ANA,Long-range shot,3,5,-2,Within 10s of draw
+ANA,"Netward advance, goalie central",0,5,-5,Within 10s of draw
+ANA,"Netward advance, goalie wide",2,3,-1,Within 10s of draw
+ANA,Short finish after puck moved back,7,5,2,Within 10s of draw
+ANA,Tracking insufficient or ambiguous,3,4,-1,Within 10s of draw
+ANA,Wide lateral movement,3,6,-3,Within 10s of draw
+BOS,Empty net,4,0,4,Within 10s of draw
+BOS,Long-range shot,7,3,4,Within 10s of draw
+BOS,"Netward advance, goalie central",4,5,-1,Within 10s of draw
+BOS,"Netward advance, goalie wide",6,1,5,Within 10s of draw
+BOS,Short finish after puck moved back,5,5,0,Within 10s of draw
+BOS,Tracking insufficient or ambiguous,2,5,-3,Within 10s of draw
+BOS,Wide lateral movement,3,5,-2,Within 10s of draw
+BUF,Empty net,4,2,2,Within 10s of draw
+BUF,Long-range shot,5,2,3,Within 10s of draw
+BUF,"Netward advance, goalie central",2,4,-2,Within 10s of draw
+BUF,"Netward advance, goalie wide",3,3,0,Within 10s of draw
+BUF,Short finish after puck moved back,3,3,0,Within 10s of draw
+BUF,Tracking insufficient or ambiguous,1,1,0,Within 10s of draw
+BUF,Wide lateral movement,7,4,3,Within 10s of draw
+CAR,Empty net,1,1,0,Within 10s of draw
+CAR,Long-range shot,6,1,5,Within 10s of draw
+CAR,"Netward advance, goalie central",2,5,-3,Within 10s of draw
+CAR,"Netward advance, goalie wide",4,2,2,Within 10s of draw
+CAR,Short finish after puck moved back,2,2,0,Within 10s of draw
+CAR,Tracking insufficient or ambiguous,6,2,4,Within 10s of draw
+CAR,Wide lateral movement,6,6,0,Within 10s of draw
+CBJ,Empty net,1,4,-3,Within 10s of draw
+CBJ,Long-range shot,5,9,-4,Within 10s of draw
+CBJ,"Netward advance, goalie central",2,0,2,Within 10s of draw
+CBJ,"Netward advance, goalie wide",4,1,3,Within 10s of draw
+CBJ,Short finish after puck moved back,3,7,-4,Within 10s of draw
+CBJ,Tracking insufficient or ambiguous,2,1,1,Within 10s of draw
+CBJ,Wide lateral movement,2,3,-1,Within 10s of draw
+CGY,Empty net,0,3,-3,Within 10s of draw
+CGY,Long-range shot,4,1,3,Within 10s of draw
+CGY,"Netward advance, goalie central",5,1,4,Within 10s of draw
+CGY,"Netward advance, goalie wide",3,6,-3,Within 10s of draw
+CGY,Short finish after puck moved back,2,2,0,Within 10s of draw
+CGY,Tracking insufficient or ambiguous,0,0,0,Within 10s of draw
+CGY,Wide lateral movement,4,2,2,Within 10s of draw
+CHI,Empty net,2,1,1,Within 10s of draw
+CHI,Long-range shot,1,3,-2,Within 10s of draw
+CHI,"Netward advance, goalie central",4,4,0,Within 10s of draw
+CHI,"Netward advance, goalie wide",4,7,-3,Within 10s of draw
+CHI,Short finish after puck moved back,4,4,0,Within 10s of draw
+CHI,Tracking insufficient or ambiguous,1,1,0,Within 10s of draw
+CHI,Wide lateral movement,4,8,-4,Within 10s of draw
+COL,Empty net,0,3,-3,Within 10s of draw
+COL,Long-range shot,5,1,4,Within 10s of draw
+COL,"Netward advance, goalie central",7,3,4,Within 10s of draw
+COL,"Netward advance, goalie wide",5,5,0,Within 10s of draw
+COL,Short finish after puck moved back,3,4,-1,Within 10s of draw
+COL,Tracking insufficient or ambiguous,2,2,0,Within 10s of draw
+COL,Wide lateral movement,5,4,1,Within 10s of draw
+DAL,Empty net,2,0,2,Within 10s of draw
+DAL,Long-range shot,2,7,-5,Within 10s of draw
+DAL,"Netward advance, goalie central",4,2,2,Within 10s of draw
+DAL,"Netward advance, goalie wide",6,3,3,Within 10s of draw
+DAL,Short finish after puck moved back,7,0,7,Within 10s of draw
+DAL,Tracking insufficient or ambiguous,1,1,0,Within 10s of draw
+DAL,Wide lateral movement,0,3,-3,Within 10s of draw
+DET,Empty net,0,3,-3,Within 10s of draw
+DET,Long-range shot,1,3,-2,Within 10s of draw
+DET,"Netward advance, goalie central",3,1,2,Within 10s of draw
+DET,"Netward advance, goalie wide",4,5,-1,Within 10s of draw
+DET,Short finish after puck moved back,4,2,2,Within 10s of draw
+DET,Tracking insufficient or ambiguous,3,2,1,Within 10s of draw
+DET,Wide lateral movement,1,3,-2,Within 10s of draw
+EDM,Empty net,3,1,2,Within 10s of draw
+EDM,Long-range shot,7,4,3,Within 10s of draw
+EDM,"Netward advance, goalie central",5,7,-2,Within 10s of draw
+EDM,"Netward advance, goalie wide",4,3,1,Within 10s of draw
+EDM,Short finish after puck moved back,5,6,-1,Within 10s of draw
+EDM,Tracking insufficient or ambiguous,3,2,1,Within 10s of draw
+EDM,Wide lateral movement,3,2,1,Within 10s of draw
+FLA,Empty net,1,1,0,Within 10s of draw
+FLA,Long-range shot,1,4,-3,Within 10s of draw
+FLA,"Netward advance, goalie central",0,4,-4,Within 10s of draw
+FLA,"Netward advance, goalie wide",4,3,1,Within 10s of draw
+FLA,Short finish after puck moved back,6,3,3,Within 10s of draw
+FLA,Tracking insufficient or ambiguous,3,7,-4,Within 10s of draw
+FLA,Wide lateral movement,5,5,0,Within 10s of draw
+LAK,Empty net,1,1,0,Within 10s of draw
+LAK,Long-range shot,2,3,-1,Within 10s of draw
+LAK,"Netward advance, goalie central",1,2,-1,Within 10s of draw
+LAK,"Netward advance, goalie wide",8,4,4,Within 10s of draw
+LAK,Short finish after puck moved back,2,6,-4,Within 10s of draw
+LAK,Tracking insufficient or ambiguous,3,1,2,Within 10s of draw
+LAK,Wide lateral movement,2,5,-3,Within 10s of draw
+MIN,Empty net,2,1,1,Within 10s of draw
+MIN,Long-range shot,3,5,-2,Within 10s of draw
+MIN,"Netward advance, goalie central",7,2,5,Within 10s of draw
+MIN,"Netward advance, goalie wide",5,7,-2,Within 10s of draw
+MIN,Short finish after puck moved back,6,8,-2,Within 10s of draw
+MIN,Tracking insufficient or ambiguous,3,3,0,Within 10s of draw
+MIN,Wide lateral movement,6,4,2,Within 10s of draw
+MTL,Empty net,1,1,0,Within 10s of draw
+MTL,Long-range shot,7,6,1,Within 10s of draw
+MTL,"Netward advance, goalie central",4,2,2,Within 10s of draw
+MTL,"Netward advance, goalie wide",5,5,0,Within 10s of draw
+MTL,Short finish after puck moved back,2,2,0,Within 10s of draw
+MTL,Tracking insufficient or ambiguous,1,3,-2,Within 10s of draw
+MTL,Wide lateral movement,2,1,1,Within 10s of draw
+NJD,Empty net,2,1,1,Within 10s of draw
+NJD,Long-range shot,1,0,1,Within 10s of draw
+NJD,"Netward advance, goalie central",3,5,-2,Within 10s of draw
+NJD,"Netward advance, goalie wide",5,4,1,Within 10s of draw
+NJD,Short finish after puck moved back,2,5,-3,Within 10s of draw
+NJD,Tracking insufficient or ambiguous,2,1,1,Within 10s of draw
+NJD,Wide lateral movement,4,3,1,Within 10s of draw
+NSH,Empty net,3,1,2,Within 10s of draw
+NSH,Long-range shot,3,7,-4,Within 10s of draw
+NSH,"Netward advance, goalie central",4,3,1,Within 10s of draw
+NSH,"Netward advance, goalie wide",3,5,-2,Within 10s of draw
+NSH,Short finish after puck moved back,5,2,3,Within 10s of draw
+NSH,Tracking insufficient or ambiguous,3,1,2,Within 10s of draw
+NSH,Wide lateral movement,1,2,-1,Within 10s of draw
+NYI,Empty net,1,1,0,Within 10s of draw
+NYI,Long-range shot,5,2,3,Within 10s of draw
+NYI,"Netward advance, goalie central",2,4,-2,Within 10s of draw
+NYI,"Netward advance, goalie wide",7,5,2,Within 10s of draw
+NYI,Short finish after puck moved back,1,4,-3,Within 10s of draw
+NYI,Tracking insufficient or ambiguous,2,1,1,Within 10s of draw
+NYI,Wide lateral movement,7,2,5,Within 10s of draw
+NYR,Empty net,1,1,0,Within 10s of draw
+NYR,Long-range shot,6,5,1,Within 10s of draw
+NYR,"Netward advance, goalie central",0,3,-3,Within 10s of draw
+NYR,"Netward advance, goalie wide",2,4,-2,Within 10s of draw
+NYR,Short finish after puck moved back,2,6,-4,Within 10s of draw
+NYR,Tracking insufficient or ambiguous,2,1,1,Within 10s of draw
+NYR,Wide lateral movement,6,4,2,Within 10s of draw
+OTT,Empty net,1,0,1,Within 10s of draw
+OTT,Long-range shot,3,3,0,Within 10s of draw
+OTT,"Netward advance, goalie central",4,3,1,Within 10s of draw
+OTT,"Netward advance, goalie wide",1,2,-1,Within 10s of draw
+OTT,Short finish after puck moved back,3,3,0,Within 10s of draw
+OTT,Tracking insufficient or ambiguous,1,1,0,Within 10s of draw
+OTT,Wide lateral movement,10,3,7,Within 10s of draw
+PHI,Empty net,2,0,2,Within 10s of draw
+PHI,Long-range shot,2,9,-7,Within 10s of draw
+PHI,"Netward advance, goalie central",1,2,-1,Within 10s of draw
+PHI,"Netward advance, goalie wide",1,1,0,Within 10s of draw
+PHI,Short finish after puck moved back,0,1,-1,Within 10s of draw
+PHI,Tracking insufficient or ambiguous,4,1,3,Within 10s of draw
+PHI,Wide lateral movement,1,2,-1,Within 10s of draw
+PIT,Empty net,1,0,1,Within 10s of draw
+PIT,Long-range shot,6,3,3,Within 10s of draw
+PIT,"Netward advance, goalie central",8,1,7,Within 10s of draw
+PIT,"Netward advance, goalie wide",3,4,-1,Within 10s of draw
+PIT,Short finish after puck moved back,7,1,6,Within 10s of draw
+PIT,Tracking insufficient or ambiguous,2,3,-1,Within 10s of draw
+PIT,Wide lateral movement,2,2,0,Within 10s of draw
+SEA,Empty net,2,5,-3,Within 10s of draw
+SEA,Long-range shot,2,3,-1,Within 10s of draw
+SEA,"Netward advance, goalie central",5,6,-1,Within 10s of draw
+SEA,"Netward advance, goalie wide",7,4,3,Within 10s of draw
+SEA,Short finish after puck moved back,1,3,-2,Within 10s of draw
+SEA,Tracking insufficient or ambiguous,0,4,-4,Within 10s of draw
+SEA,Wide lateral movement,4,1,3,Within 10s of draw
+SJS,Empty net,1,3,-2,Within 10s of draw
+SJS,Long-range shot,6,5,1,Within 10s of draw
+SJS,"Netward advance, goalie central",3,6,-3,Within 10s of draw
+SJS,"Netward advance, goalie wide",4,4,0,Within 10s of draw
+SJS,Short finish after puck moved back,4,7,-3,Within 10s of draw
+SJS,Tracking insufficient or ambiguous,2,0,2,Within 10s of draw
+SJS,Wide lateral movement,5,3,2,Within 10s of draw
+STL,Empty net,4,2,2,Within 10s of draw
+STL,Long-range shot,1,4,-3,Within 10s of draw
+STL,"Netward advance, goalie central",1,6,-5,Within 10s of draw
+STL,"Netward advance, goalie wide",0,5,-5,Within 10s of draw
+STL,Short finish after puck moved back,5,6,-1,Within 10s of draw
+STL,Tracking insufficient or ambiguous,1,0,1,Within 10s of draw
+STL,Wide lateral movement,1,5,-4,Within 10s of draw
+TBL,Empty net,1,1,0,Within 10s of draw
+TBL,Long-range shot,5,3,2,Within 10s of draw
+TBL,"Netward advance, goalie central",5,1,4,Within 10s of draw
+TBL,"Netward advance, goalie wide",2,5,-3,Within 10s of draw
+TBL,Short finish after puck moved back,1,2,-1,Within 10s of draw
+TBL,Tracking insufficient or ambiguous,1,0,1,Within 10s of draw
+TBL,Wide lateral movement,5,6,-1,Within 10s of draw
+TOR,Empty net,2,1,1,Within 10s of draw
+TOR,Long-range shot,3,2,1,Within 10s of draw
+TOR,"Netward advance, goalie central",1,5,-4,Within 10s of draw
+TOR,"Netward advance, goalie wide",7,5,2,Within 10s of draw
+TOR,Short finish after puck moved back,8,1,7,Within 10s of draw
+TOR,Tracking insufficient or ambiguous,0,3,-3,Within 10s of draw
+TOR,Wide lateral movement,1,8,-7,Within 10s of draw
+UTA,Empty net,3,2,1,Within 10s of draw
+UTA,Long-range shot,1,2,-1,Within 10s of draw
+UTA,"Netward advance, goalie central",4,3,1,Within 10s of draw
+UTA,"Netward advance, goalie wide",5,2,3,Within 10s of draw
+UTA,Short finish after puck moved back,1,2,-1,Within 10s of draw
+UTA,Tracking insufficient or ambiguous,3,2,1,Within 10s of draw
+UTA,Wide lateral movement,3,5,-2,Within 10s of draw
+VAN,Empty net,0,2,-2,Within 10s of draw
+VAN,Long-range shot,1,6,-5,Within 10s of draw
+VAN,"Netward advance, goalie central",5,3,2,Within 10s of draw
+VAN,"Netward advance, goalie wide",1,9,-8,Within 10s of draw
+VAN,Short finish after puck moved back,6,6,0,Within 10s of draw
+VAN,Tracking insufficient or ambiguous,2,2,0,Within 10s of draw
+VAN,Wide lateral movement,3,1,2,Within 10s of draw
+VGK,Empty net,2,1,1,Within 10s of draw
+VGK,Long-range shot,6,2,4,Within 10s of draw
+VGK,"Netward advance, goalie central",3,2,1,Within 10s of draw
+VGK,"Netward advance, goalie wide",2,4,-2,Within 10s of draw
+VGK,Short finish after puck moved back,3,1,2,Within 10s of draw
+VGK,Tracking insufficient or ambiguous,1,4,-3,Within 10s of draw
+VGK,Wide lateral movement,5,1,4,Within 10s of draw
+WPG,Empty net,1,2,-1,Within 10s of draw
+WPG,Long-range shot,5,3,2,Within 10s of draw
+WPG,"Netward advance, goalie central",4,4,0,Within 10s of draw
+WPG,"Netward advance, goalie wide",5,2,3,Within 10s of draw
+WPG,Short finish after puck moved back,5,5,0,Within 10s of draw
+WPG,Tracking insufficient or ambiguous,0,1,-1,Within 10s of draw
+WPG,Wide lateral movement,1,3,-2,Within 10s of draw
+WSH,Empty net,0,4,-4,Within 10s of draw
+WSH,Long-range shot,5,4,1,Within 10s of draw
+WSH,"Netward advance, goalie central",4,3,1,Within 10s of draw
+WSH,"Netward advance, goalie wide",2,1,1,Within 10s of draw
+WSH,Short finish after puck moved back,5,6,-1,Within 10s of draw
+WSH,Tracking insufficient or ambiguous,2,2,0,Within 10s of draw
+WSH,Wide lateral movement,3,3,0,Within 10s of draw
+ANA,Empty net,0,0,0,Won offensive draw within 10s
+ANA,Long-range shot,2,4,-2,Won offensive draw within 10s
+ANA,"Netward advance, goalie central",0,4,-4,Won offensive draw within 10s
+ANA,"Netward advance, goalie wide",2,3,-1,Won offensive draw within 10s
+ANA,Short finish after puck moved back,3,5,-2,Won offensive draw within 10s
+ANA,Tracking insufficient or ambiguous,3,4,-1,Won offensive draw within 10s
+ANA,Wide lateral movement,3,6,-3,Won offensive draw within 10s
+BOS,Empty net,0,0,0,Won offensive draw within 10s
+BOS,Long-range shot,5,3,2,Won offensive draw within 10s
+BOS,"Netward advance, goalie central",2,4,-2,Won offensive draw within 10s
+BOS,"Netward advance, goalie wide",4,0,4,Won offensive draw within 10s
+BOS,Short finish after puck moved back,2,3,-1,Won offensive draw within 10s
+BOS,Tracking insufficient or ambiguous,2,4,-2,Won offensive draw within 10s
+BOS,Wide lateral movement,3,5,-2,Won offensive draw within 10s
+BUF,Empty net,0,0,0,Won offensive draw within 10s
+BUF,Long-range shot,4,0,4,Won offensive draw within 10s
+BUF,"Netward advance, goalie central",0,2,-2,Won offensive draw within 10s
+BUF,"Netward advance, goalie wide",2,2,0,Won offensive draw within 10s
+BUF,Short finish after puck moved back,1,2,-1,Won offensive draw within 10s
+BUF,Tracking insufficient or ambiguous,1,1,0,Won offensive draw within 10s
+BUF,Wide lateral movement,5,3,2,Won offensive draw within 10s
+CAR,Empty net,0,0,0,Won offensive draw within 10s
+CAR,Long-range shot,4,1,3,Won offensive draw within 10s
+CAR,"Netward advance, goalie central",1,3,-2,Won offensive draw within 10s
+CAR,"Netward advance, goalie wide",2,1,1,Won offensive draw within 10s
+CAR,Short finish after puck moved back,2,1,1,Won offensive draw within 10s
+CAR,Tracking insufficient or ambiguous,3,2,1,Won offensive draw within 10s
+CAR,Wide lateral movement,5,6,-1,Won offensive draw within 10s
+CBJ,Empty net,0,0,0,Won offensive draw within 10s
+CBJ,Long-range shot,3,7,-4,Won offensive draw within 10s
+CBJ,"Netward advance, goalie central",2,0,2,Won offensive draw within 10s
+CBJ,"Netward advance, goalie wide",4,1,3,Won offensive draw within 10s
+CBJ,Short finish after puck moved back,2,4,-2,Won offensive draw within 10s
+CBJ,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+CBJ,Wide lateral movement,2,2,0,Won offensive draw within 10s
+CGY,Empty net,0,0,0,Won offensive draw within 10s
+CGY,Long-range shot,4,1,3,Won offensive draw within 10s
+CGY,"Netward advance, goalie central",2,1,1,Won offensive draw within 10s
+CGY,"Netward advance, goalie wide",0,3,-3,Won offensive draw within 10s
+CGY,Short finish after puck moved back,2,2,0,Won offensive draw within 10s
+CGY,Tracking insufficient or ambiguous,0,0,0,Won offensive draw within 10s
+CGY,Wide lateral movement,4,1,3,Won offensive draw within 10s
+CHI,Empty net,0,0,0,Won offensive draw within 10s
+CHI,Long-range shot,0,1,-1,Won offensive draw within 10s
+CHI,"Netward advance, goalie central",3,1,2,Won offensive draw within 10s
+CHI,"Netward advance, goalie wide",2,4,-2,Won offensive draw within 10s
+CHI,Short finish after puck moved back,1,3,-2,Won offensive draw within 10s
+CHI,Tracking insufficient or ambiguous,1,1,0,Won offensive draw within 10s
+CHI,Wide lateral movement,4,7,-3,Won offensive draw within 10s
+COL,Empty net,0,0,0,Won offensive draw within 10s
+COL,Long-range shot,5,1,4,Won offensive draw within 10s
+COL,"Netward advance, goalie central",4,0,4,Won offensive draw within 10s
+COL,"Netward advance, goalie wide",5,4,1,Won offensive draw within 10s
+COL,Short finish after puck moved back,3,3,0,Won offensive draw within 10s
+COL,Tracking insufficient or ambiguous,2,2,0,Won offensive draw within 10s
+COL,Wide lateral movement,5,2,3,Won offensive draw within 10s
+DAL,Empty net,0,0,0,Won offensive draw within 10s
+DAL,Long-range shot,2,7,-5,Won offensive draw within 10s
+DAL,"Netward advance, goalie central",4,2,2,Won offensive draw within 10s
+DAL,"Netward advance, goalie wide",5,2,3,Won offensive draw within 10s
+DAL,Short finish after puck moved back,7,0,7,Won offensive draw within 10s
+DAL,Tracking insufficient or ambiguous,1,0,1,Won offensive draw within 10s
+DAL,Wide lateral movement,0,2,-2,Won offensive draw within 10s
+DET,Empty net,0,0,0,Won offensive draw within 10s
+DET,Long-range shot,1,2,-1,Won offensive draw within 10s
+DET,"Netward advance, goalie central",3,1,2,Won offensive draw within 10s
+DET,"Netward advance, goalie wide",4,3,1,Won offensive draw within 10s
+DET,Short finish after puck moved back,3,1,2,Won offensive draw within 10s
+DET,Tracking insufficient or ambiguous,2,2,0,Won offensive draw within 10s
+DET,Wide lateral movement,1,3,-2,Won offensive draw within 10s
+EDM,Empty net,0,0,0,Won offensive draw within 10s
+EDM,Long-range shot,5,4,1,Won offensive draw within 10s
+EDM,"Netward advance, goalie central",2,2,0,Won offensive draw within 10s
+EDM,"Netward advance, goalie wide",0,3,-3,Won offensive draw within 10s
+EDM,Short finish after puck moved back,5,4,1,Won offensive draw within 10s
+EDM,Tracking insufficient or ambiguous,3,1,2,Won offensive draw within 10s
+EDM,Wide lateral movement,2,2,0,Won offensive draw within 10s
+FLA,Empty net,0,0,0,Won offensive draw within 10s
+FLA,Long-range shot,1,3,-2,Won offensive draw within 10s
+FLA,"Netward advance, goalie central",0,3,-3,Won offensive draw within 10s
+FLA,"Netward advance, goalie wide",4,1,3,Won offensive draw within 10s
+FLA,Short finish after puck moved back,2,2,0,Won offensive draw within 10s
+FLA,Tracking insufficient or ambiguous,2,5,-3,Won offensive draw within 10s
+FLA,Wide lateral movement,5,5,0,Won offensive draw within 10s
+LAK,Empty net,0,0,0,Won offensive draw within 10s
+LAK,Long-range shot,2,3,-1,Won offensive draw within 10s
+LAK,"Netward advance, goalie central",1,2,-1,Won offensive draw within 10s
+LAK,"Netward advance, goalie wide",3,3,0,Won offensive draw within 10s
+LAK,Short finish after puck moved back,1,2,-1,Won offensive draw within 10s
+LAK,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+LAK,Wide lateral movement,2,4,-2,Won offensive draw within 10s
+MIN,Empty net,0,0,0,Won offensive draw within 10s
+MIN,Long-range shot,2,4,-2,Won offensive draw within 10s
+MIN,"Netward advance, goalie central",4,2,2,Won offensive draw within 10s
+MIN,"Netward advance, goalie wide",3,2,1,Won offensive draw within 10s
+MIN,Short finish after puck moved back,5,7,-2,Won offensive draw within 10s
+MIN,Tracking insufficient or ambiguous,1,3,-2,Won offensive draw within 10s
+MIN,Wide lateral movement,5,3,2,Won offensive draw within 10s
+MTL,Empty net,0,0,0,Won offensive draw within 10s
+MTL,Long-range shot,6,4,2,Won offensive draw within 10s
+MTL,"Netward advance, goalie central",3,1,2,Won offensive draw within 10s
+MTL,"Netward advance, goalie wide",2,3,-1,Won offensive draw within 10s
+MTL,Short finish after puck moved back,2,1,1,Won offensive draw within 10s
+MTL,Tracking insufficient or ambiguous,0,3,-3,Won offensive draw within 10s
+MTL,Wide lateral movement,2,1,1,Won offensive draw within 10s
+NJD,Empty net,0,0,0,Won offensive draw within 10s
+NJD,Long-range shot,1,0,1,Won offensive draw within 10s
+NJD,"Netward advance, goalie central",2,3,-1,Won offensive draw within 10s
+NJD,"Netward advance, goalie wide",4,4,0,Won offensive draw within 10s
+NJD,Short finish after puck moved back,2,3,-1,Won offensive draw within 10s
+NJD,Tracking insufficient or ambiguous,1,0,1,Won offensive draw within 10s
+NJD,Wide lateral movement,3,1,2,Won offensive draw within 10s
+NSH,Empty net,0,0,0,Won offensive draw within 10s
+NSH,Long-range shot,2,5,-3,Won offensive draw within 10s
+NSH,"Netward advance, goalie central",4,3,1,Won offensive draw within 10s
+NSH,"Netward advance, goalie wide",2,2,0,Won offensive draw within 10s
+NSH,Short finish after puck moved back,2,1,1,Won offensive draw within 10s
+NSH,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+NSH,Wide lateral movement,0,2,-2,Won offensive draw within 10s
+NYI,Empty net,0,0,0,Won offensive draw within 10s
+NYI,Long-range shot,5,2,3,Won offensive draw within 10s
+NYI,"Netward advance, goalie central",2,4,-2,Won offensive draw within 10s
+NYI,"Netward advance, goalie wide",4,2,2,Won offensive draw within 10s
+NYI,Short finish after puck moved back,0,3,-3,Won offensive draw within 10s
+NYI,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+NYI,Wide lateral movement,7,1,6,Won offensive draw within 10s
+NYR,Empty net,0,0,0,Won offensive draw within 10s
+NYR,Long-range shot,3,5,-2,Won offensive draw within 10s
+NYR,"Netward advance, goalie central",0,2,-2,Won offensive draw within 10s
+NYR,"Netward advance, goalie wide",1,2,-1,Won offensive draw within 10s
+NYR,Short finish after puck moved back,2,3,-1,Won offensive draw within 10s
+NYR,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+NYR,Wide lateral movement,3,4,-1,Won offensive draw within 10s
+OTT,Empty net,0,0,0,Won offensive draw within 10s
+OTT,Long-range shot,2,3,-1,Won offensive draw within 10s
+OTT,"Netward advance, goalie central",3,3,0,Won offensive draw within 10s
+OTT,"Netward advance, goalie wide",1,2,-1,Won offensive draw within 10s
+OTT,Short finish after puck moved back,1,2,-1,Won offensive draw within 10s
+OTT,Tracking insufficient or ambiguous,1,0,1,Won offensive draw within 10s
+OTT,Wide lateral movement,8,1,7,Won offensive draw within 10s
+PHI,Empty net,0,0,0,Won offensive draw within 10s
+PHI,Long-range shot,2,6,-4,Won offensive draw within 10s
+PHI,"Netward advance, goalie central",1,1,0,Won offensive draw within 10s
+PHI,"Netward advance, goalie wide",1,1,0,Won offensive draw within 10s
+PHI,Short finish after puck moved back,0,1,-1,Won offensive draw within 10s
+PHI,Tracking insufficient or ambiguous,4,1,3,Won offensive draw within 10s
+PHI,Wide lateral movement,0,2,-2,Won offensive draw within 10s
+PIT,Empty net,0,0,0,Won offensive draw within 10s
+PIT,Long-range shot,3,3,0,Won offensive draw within 10s
+PIT,"Netward advance, goalie central",2,1,1,Won offensive draw within 10s
+PIT,"Netward advance, goalie wide",2,2,0,Won offensive draw within 10s
+PIT,Short finish after puck moved back,5,1,4,Won offensive draw within 10s
+PIT,Tracking insufficient or ambiguous,1,1,0,Won offensive draw within 10s
+PIT,Wide lateral movement,1,2,-1,Won offensive draw within 10s
+SEA,Empty net,0,0,0,Won offensive draw within 10s
+SEA,Long-range shot,2,2,0,Won offensive draw within 10s
+SEA,"Netward advance, goalie central",5,5,0,Won offensive draw within 10s
+SEA,"Netward advance, goalie wide",5,3,2,Won offensive draw within 10s
+SEA,Short finish after puck moved back,0,3,-3,Won offensive draw within 10s
+SEA,Tracking insufficient or ambiguous,0,4,-4,Won offensive draw within 10s
+SEA,Wide lateral movement,2,1,1,Won offensive draw within 10s
+SJS,Empty net,0,0,0,Won offensive draw within 10s
+SJS,Long-range shot,5,4,1,Won offensive draw within 10s
+SJS,"Netward advance, goalie central",3,1,2,Won offensive draw within 10s
+SJS,"Netward advance, goalie wide",2,2,0,Won offensive draw within 10s
+SJS,Short finish after puck moved back,4,4,0,Won offensive draw within 10s
+SJS,Tracking insufficient or ambiguous,1,0,1,Won offensive draw within 10s
+SJS,Wide lateral movement,3,3,0,Won offensive draw within 10s
+STL,Empty net,0,0,0,Won offensive draw within 10s
+STL,Long-range shot,1,3,-2,Won offensive draw within 10s
+STL,"Netward advance, goalie central",1,6,-5,Won offensive draw within 10s
+STL,"Netward advance, goalie wide",0,4,-4,Won offensive draw within 10s
+STL,Short finish after puck moved back,4,4,0,Won offensive draw within 10s
+STL,Tracking insufficient or ambiguous,1,0,1,Won offensive draw within 10s
+STL,Wide lateral movement,1,3,-2,Won offensive draw within 10s
+TBL,Empty net,0,0,0,Won offensive draw within 10s
+TBL,Long-range shot,4,2,2,Won offensive draw within 10s
+TBL,"Netward advance, goalie central",4,0,4,Won offensive draw within 10s
+TBL,"Netward advance, goalie wide",2,3,-1,Won offensive draw within 10s
+TBL,Short finish after puck moved back,0,2,-2,Won offensive draw within 10s
+TBL,Tracking insufficient or ambiguous,0,0,0,Won offensive draw within 10s
+TBL,Wide lateral movement,3,6,-3,Won offensive draw within 10s
+TOR,Empty net,0,0,0,Won offensive draw within 10s
+TOR,Long-range shot,1,2,-1,Won offensive draw within 10s
+TOR,"Netward advance, goalie central",1,3,-2,Won offensive draw within 10s
+TOR,"Netward advance, goalie wide",0,2,-2,Won offensive draw within 10s
+TOR,Short finish after puck moved back,2,1,1,Won offensive draw within 10s
+TOR,Tracking insufficient or ambiguous,0,0,0,Won offensive draw within 10s
+TOR,Wide lateral movement,1,5,-4,Won offensive draw within 10s
+UTA,Empty net,0,0,0,Won offensive draw within 10s
+UTA,Long-range shot,1,0,1,Won offensive draw within 10s
+UTA,"Netward advance, goalie central",2,2,0,Won offensive draw within 10s
+UTA,"Netward advance, goalie wide",3,1,2,Won offensive draw within 10s
+UTA,Short finish after puck moved back,1,0,1,Won offensive draw within 10s
+UTA,Tracking insufficient or ambiguous,3,1,2,Won offensive draw within 10s
+UTA,Wide lateral movement,2,4,-2,Won offensive draw within 10s
+VAN,Empty net,0,0,0,Won offensive draw within 10s
+VAN,Long-range shot,1,5,-4,Won offensive draw within 10s
+VAN,"Netward advance, goalie central",3,3,0,Won offensive draw within 10s
+VAN,"Netward advance, goalie wide",1,7,-6,Won offensive draw within 10s
+VAN,Short finish after puck moved back,3,3,0,Won offensive draw within 10s
+VAN,Tracking insufficient or ambiguous,2,1,1,Won offensive draw within 10s
+VAN,Wide lateral movement,3,0,3,Won offensive draw within 10s
+VGK,Empty net,0,0,0,Won offensive draw within 10s
+VGK,Long-range shot,5,2,3,Won offensive draw within 10s
+VGK,"Netward advance, goalie central",1,1,0,Won offensive draw within 10s
+VGK,"Netward advance, goalie wide",1,0,1,Won offensive draw within 10s
+VGK,Short finish after puck moved back,2,1,1,Won offensive draw within 10s
+VGK,Tracking insufficient or ambiguous,1,4,-3,Won offensive draw within 10s
+VGK,Wide lateral movement,5,1,4,Won offensive draw within 10s
+WPG,Empty net,0,0,0,Won offensive draw within 10s
+WPG,Long-range shot,4,1,3,Won offensive draw within 10s
+WPG,"Netward advance, goalie central",3,1,2,Won offensive draw within 10s
+WPG,"Netward advance, goalie wide",3,2,1,Won offensive draw within 10s
+WPG,Short finish after puck moved back,4,4,0,Won offensive draw within 10s
+WPG,Tracking insufficient or ambiguous,0,1,-1,Won offensive draw within 10s
+WPG,Wide lateral movement,1,3,-2,Won offensive draw within 10s
+WSH,Empty net,0,0,0,Won offensive draw within 10s
+WSH,Long-range shot,5,3,2,Won offensive draw within 10s
+WSH,"Netward advance, goalie central",1,2,-1,Won offensive draw within 10s
+WSH,"Netward advance, goalie wide",1,1,0,Won offensive draw within 10s
+WSH,Short finish after puck moved back,5,2,3,Won offensive draw within 10s
+WSH,Tracking insufficient or ambiguous,2,2,0,Won offensive draw within 10s
+WSH,Wide lateral movement,2,2,0,Won offensive draw within 10s
+ANA,Empty net,0,0,0,PP within 10s of draw
+ANA,Long-range shot,1,1,0,PP within 10s of draw
+ANA,"Netward advance, goalie central",0,2,-2,PP within 10s of draw
+ANA,"Netward advance, goalie wide",2,1,1,PP within 10s of draw
+ANA,Short finish after puck moved back,1,4,-3,PP within 10s of draw
+ANA,Tracking insufficient or ambiguous,0,3,-3,PP within 10s of draw
+ANA,Wide lateral movement,0,1,-1,PP within 10s of draw
+BOS,Empty net,0,0,0,PP within 10s of draw
+BOS,Long-range shot,3,1,2,PP within 10s of draw
+BOS,"Netward advance, goalie central",2,2,0,PP within 10s of draw
+BOS,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+BOS,Short finish after puck moved back,1,0,1,PP within 10s of draw
+BOS,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+BOS,Wide lateral movement,1,3,-2,PP within 10s of draw
+BUF,Empty net,0,0,0,PP within 10s of draw
+BUF,Long-range shot,0,0,0,PP within 10s of draw
+BUF,"Netward advance, goalie central",0,1,-1,PP within 10s of draw
+BUF,"Netward advance, goalie wide",1,2,-1,PP within 10s of draw
+BUF,Short finish after puck moved back,0,1,-1,PP within 10s of draw
+BUF,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+BUF,Wide lateral movement,1,2,-1,PP within 10s of draw
+CAR,Empty net,0,0,0,PP within 10s of draw
+CAR,Long-range shot,4,0,4,PP within 10s of draw
+CAR,"Netward advance, goalie central",0,4,-4,PP within 10s of draw
+CAR,"Netward advance, goalie wide",0,0,0,PP within 10s of draw
+CAR,Short finish after puck moved back,0,0,0,PP within 10s of draw
+CAR,Tracking insufficient or ambiguous,1,1,0,PP within 10s of draw
+CAR,Wide lateral movement,5,2,3,PP within 10s of draw
+CBJ,Empty net,0,0,0,PP within 10s of draw
+CBJ,Long-range shot,1,4,-3,PP within 10s of draw
+CBJ,"Netward advance, goalie central",1,0,1,PP within 10s of draw
+CBJ,"Netward advance, goalie wide",2,1,1,PP within 10s of draw
+CBJ,Short finish after puck moved back,1,2,-1,PP within 10s of draw
+CBJ,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+CBJ,Wide lateral movement,0,1,-1,PP within 10s of draw
+CGY,Empty net,0,0,0,PP within 10s of draw
+CGY,Long-range shot,1,1,0,PP within 10s of draw
+CGY,"Netward advance, goalie central",1,1,0,PP within 10s of draw
+CGY,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+CGY,Short finish after puck moved back,1,0,1,PP within 10s of draw
+CGY,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+CGY,Wide lateral movement,1,0,1,PP within 10s of draw
+CHI,Empty net,0,0,0,PP within 10s of draw
+CHI,Long-range shot,0,0,0,PP within 10s of draw
+CHI,"Netward advance, goalie central",0,1,-1,PP within 10s of draw
+CHI,"Netward advance, goalie wide",2,2,0,PP within 10s of draw
+CHI,Short finish after puck moved back,0,2,-2,PP within 10s of draw
+CHI,Tracking insufficient or ambiguous,1,0,1,PP within 10s of draw
+CHI,Wide lateral movement,2,3,-1,PP within 10s of draw
+COL,Empty net,0,0,0,PP within 10s of draw
+COL,Long-range shot,3,0,3,PP within 10s of draw
+COL,"Netward advance, goalie central",1,0,1,PP within 10s of draw
+COL,"Netward advance, goalie wide",3,1,2,PP within 10s of draw
+COL,Short finish after puck moved back,1,1,0,PP within 10s of draw
+COL,Tracking insufficient or ambiguous,0,2,-2,PP within 10s of draw
+COL,Wide lateral movement,2,3,-1,PP within 10s of draw
+DAL,Empty net,0,0,0,PP within 10s of draw
+DAL,Long-range shot,0,0,0,PP within 10s of draw
+DAL,"Netward advance, goalie central",2,1,1,PP within 10s of draw
+DAL,"Netward advance, goalie wide",2,3,-1,PP within 10s of draw
+DAL,Short finish after puck moved back,2,0,2,PP within 10s of draw
+DAL,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+DAL,Wide lateral movement,0,0,0,PP within 10s of draw
+DET,Empty net,0,0,0,PP within 10s of draw
+DET,Long-range shot,0,1,-1,PP within 10s of draw
+DET,"Netward advance, goalie central",3,0,3,PP within 10s of draw
+DET,"Netward advance, goalie wide",2,1,1,PP within 10s of draw
+DET,Short finish after puck moved back,2,0,2,PP within 10s of draw
+DET,Tracking insufficient or ambiguous,1,0,1,PP within 10s of draw
+DET,Wide lateral movement,1,0,1,PP within 10s of draw
+EDM,Empty net,0,0,0,PP within 10s of draw
+EDM,Long-range shot,2,0,2,PP within 10s of draw
+EDM,"Netward advance, goalie central",1,3,-2,PP within 10s of draw
+EDM,"Netward advance, goalie wide",2,2,0,PP within 10s of draw
+EDM,Short finish after puck moved back,1,1,0,PP within 10s of draw
+EDM,Tracking insufficient or ambiguous,1,1,0,PP within 10s of draw
+EDM,Wide lateral movement,1,0,1,PP within 10s of draw
+FLA,Empty net,0,0,0,PP within 10s of draw
+FLA,Long-range shot,0,0,0,PP within 10s of draw
+FLA,"Netward advance, goalie central",0,2,-2,PP within 10s of draw
+FLA,"Netward advance, goalie wide",2,0,2,PP within 10s of draw
+FLA,Short finish after puck moved back,1,1,0,PP within 10s of draw
+FLA,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+FLA,Wide lateral movement,1,2,-1,PP within 10s of draw
+LAK,Empty net,0,0,0,PP within 10s of draw
+LAK,Long-range shot,0,0,0,PP within 10s of draw
+LAK,"Netward advance, goalie central",1,1,0,PP within 10s of draw
+LAK,"Netward advance, goalie wide",2,1,1,PP within 10s of draw
+LAK,Short finish after puck moved back,0,3,-3,PP within 10s of draw
+LAK,Tracking insufficient or ambiguous,1,0,1,PP within 10s of draw
+LAK,Wide lateral movement,1,3,-2,PP within 10s of draw
+MIN,Empty net,0,0,0,PP within 10s of draw
+MIN,Long-range shot,0,1,-1,PP within 10s of draw
+MIN,"Netward advance, goalie central",3,0,3,PP within 10s of draw
+MIN,"Netward advance, goalie wide",1,1,0,PP within 10s of draw
+MIN,Short finish after puck moved back,0,1,-1,PP within 10s of draw
+MIN,Tracking insufficient or ambiguous,1,1,0,PP within 10s of draw
+MIN,Wide lateral movement,1,1,0,PP within 10s of draw
+MTL,Empty net,0,0,0,PP within 10s of draw
+MTL,Long-range shot,1,3,-2,PP within 10s of draw
+MTL,"Netward advance, goalie central",1,0,1,PP within 10s of draw
+MTL,"Netward advance, goalie wide",1,1,0,PP within 10s of draw
+MTL,Short finish after puck moved back,0,0,0,PP within 10s of draw
+MTL,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+MTL,Wide lateral movement,0,1,-1,PP within 10s of draw
+NJD,Empty net,0,0,0,PP within 10s of draw
+NJD,Long-range shot,1,0,1,PP within 10s of draw
+NJD,"Netward advance, goalie central",1,3,-2,PP within 10s of draw
+NJD,"Netward advance, goalie wide",2,0,2,PP within 10s of draw
+NJD,Short finish after puck moved back,1,1,0,PP within 10s of draw
+NJD,Tracking insufficient or ambiguous,2,0,2,PP within 10s of draw
+NJD,Wide lateral movement,1,0,1,PP within 10s of draw
+NSH,Empty net,0,0,0,PP within 10s of draw
+NSH,Long-range shot,1,3,-2,PP within 10s of draw
+NSH,"Netward advance, goalie central",2,1,1,PP within 10s of draw
+NSH,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+NSH,Short finish after puck moved back,1,1,0,PP within 10s of draw
+NSH,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+NSH,Wide lateral movement,1,1,0,PP within 10s of draw
+NYI,Empty net,0,0,0,PP within 10s of draw
+NYI,Long-range shot,2,0,2,PP within 10s of draw
+NYI,"Netward advance, goalie central",2,0,2,PP within 10s of draw
+NYI,"Netward advance, goalie wide",2,2,0,PP within 10s of draw
+NYI,Short finish after puck moved back,0,0,0,PP within 10s of draw
+NYI,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+NYI,Wide lateral movement,1,1,0,PP within 10s of draw
+NYR,Empty net,0,0,0,PP within 10s of draw
+NYR,Long-range shot,2,2,0,PP within 10s of draw
+NYR,"Netward advance, goalie central",0,1,-1,PP within 10s of draw
+NYR,"Netward advance, goalie wide",0,3,-3,PP within 10s of draw
+NYR,Short finish after puck moved back,1,0,1,PP within 10s of draw
+NYR,Tracking insufficient or ambiguous,1,1,0,PP within 10s of draw
+NYR,Wide lateral movement,3,1,2,PP within 10s of draw
+OTT,Empty net,0,0,0,PP within 10s of draw
+OTT,Long-range shot,0,2,-2,PP within 10s of draw
+OTT,"Netward advance, goalie central",1,1,0,PP within 10s of draw
+OTT,"Netward advance, goalie wide",1,1,0,PP within 10s of draw
+OTT,Short finish after puck moved back,1,0,1,PP within 10s of draw
+OTT,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+OTT,Wide lateral movement,3,1,2,PP within 10s of draw
+PHI,Empty net,0,0,0,PP within 10s of draw
+PHI,Long-range shot,1,1,0,PP within 10s of draw
+PHI,"Netward advance, goalie central",0,1,-1,PP within 10s of draw
+PHI,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+PHI,Short finish after puck moved back,0,0,0,PP within 10s of draw
+PHI,Tracking insufficient or ambiguous,3,0,3,PP within 10s of draw
+PHI,Wide lateral movement,0,0,0,PP within 10s of draw
+PIT,Empty net,0,0,0,PP within 10s of draw
+PIT,Long-range shot,2,2,0,PP within 10s of draw
+PIT,"Netward advance, goalie central",3,1,2,PP within 10s of draw
+PIT,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+PIT,Short finish after puck moved back,0,0,0,PP within 10s of draw
+PIT,Tracking insufficient or ambiguous,2,0,2,PP within 10s of draw
+PIT,Wide lateral movement,0,0,0,PP within 10s of draw
+SEA,Empty net,0,0,0,PP within 10s of draw
+SEA,Long-range shot,1,1,0,PP within 10s of draw
+SEA,"Netward advance, goalie central",3,2,1,PP within 10s of draw
+SEA,"Netward advance, goalie wide",3,2,1,PP within 10s of draw
+SEA,Short finish after puck moved back,1,1,0,PP within 10s of draw
+SEA,Tracking insufficient or ambiguous,0,2,-2,PP within 10s of draw
+SEA,Wide lateral movement,2,0,2,PP within 10s of draw
+SJS,Empty net,0,0,0,PP within 10s of draw
+SJS,Long-range shot,1,1,0,PP within 10s of draw
+SJS,"Netward advance, goalie central",2,1,1,PP within 10s of draw
+SJS,"Netward advance, goalie wide",1,1,0,PP within 10s of draw
+SJS,Short finish after puck moved back,1,2,-1,PP within 10s of draw
+SJS,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+SJS,Wide lateral movement,0,1,-1,PP within 10s of draw
+STL,Empty net,0,0,0,PP within 10s of draw
+STL,Long-range shot,0,0,0,PP within 10s of draw
+STL,"Netward advance, goalie central",0,4,-4,PP within 10s of draw
+STL,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+STL,Short finish after puck moved back,0,1,-1,PP within 10s of draw
+STL,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+STL,Wide lateral movement,0,3,-3,PP within 10s of draw
+TBL,Empty net,0,0,0,PP within 10s of draw
+TBL,Long-range shot,2,2,0,PP within 10s of draw
+TBL,"Netward advance, goalie central",4,0,4,PP within 10s of draw
+TBL,"Netward advance, goalie wide",2,2,0,PP within 10s of draw
+TBL,Short finish after puck moved back,0,1,-1,PP within 10s of draw
+TBL,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+TBL,Wide lateral movement,1,1,0,PP within 10s of draw
+TOR,Empty net,0,0,0,PP within 10s of draw
+TOR,Long-range shot,0,0,0,PP within 10s of draw
+TOR,"Netward advance, goalie central",0,3,-3,PP within 10s of draw
+TOR,"Netward advance, goalie wide",2,1,1,PP within 10s of draw
+TOR,Short finish after puck moved back,3,0,3,PP within 10s of draw
+TOR,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+TOR,Wide lateral movement,0,2,-2,PP within 10s of draw
+UTA,Empty net,0,0,0,PP within 10s of draw
+UTA,Long-range shot,0,1,-1,PP within 10s of draw
+UTA,"Netward advance, goalie central",1,1,0,PP within 10s of draw
+UTA,"Netward advance, goalie wide",1,0,1,PP within 10s of draw
+UTA,Short finish after puck moved back,0,0,0,PP within 10s of draw
+UTA,Tracking insufficient or ambiguous,2,0,2,PP within 10s of draw
+UTA,Wide lateral movement,0,0,0,PP within 10s of draw
+VAN,Empty net,0,0,0,PP within 10s of draw
+VAN,Long-range shot,0,3,-3,PP within 10s of draw
+VAN,"Netward advance, goalie central",1,2,-1,PP within 10s of draw
+VAN,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+VAN,Short finish after puck moved back,2,1,1,PP within 10s of draw
+VAN,Tracking insufficient or ambiguous,1,1,0,PP within 10s of draw
+VAN,Wide lateral movement,2,0,2,PP within 10s of draw
+VGK,Empty net,0,0,0,PP within 10s of draw
+VGK,Long-range shot,1,1,0,PP within 10s of draw
+VGK,"Netward advance, goalie central",1,0,1,PP within 10s of draw
+VGK,"Netward advance, goalie wide",0,0,0,PP within 10s of draw
+VGK,Short finish after puck moved back,1,0,1,PP within 10s of draw
+VGK,Tracking insufficient or ambiguous,0,0,0,PP within 10s of draw
+VGK,Wide lateral movement,2,0,2,PP within 10s of draw
+WPG,Empty net,0,0,0,PP within 10s of draw
+WPG,Long-range shot,1,1,0,PP within 10s of draw
+WPG,"Netward advance, goalie central",1,1,0,PP within 10s of draw
+WPG,"Netward advance, goalie wide",1,1,0,PP within 10s of draw
+WPG,Short finish after puck moved back,2,1,1,PP within 10s of draw
+WPG,Tracking insufficient or ambiguous,0,1,-1,PP within 10s of draw
+WPG,Wide lateral movement,0,0,0,PP within 10s of draw
+WSH,Empty net,0,0,0,PP within 10s of draw
+WSH,Long-range shot,3,2,1,PP within 10s of draw
+WSH,"Netward advance, goalie central",2,0,2,PP within 10s of draw
+WSH,"Netward advance, goalie wide",0,1,-1,PP within 10s of draw
+WSH,Short finish after puck moved back,0,0,0,PP within 10s of draw
+WSH,Tracking insufficient or ambiguous,1,0,1,PP within 10s of draw
+WSH,Wide lateral movement,1,1,0,PP within 10s of draw
+ANA,Empty net,0,0,0,PP into empty net
+ANA,Long-range shot,0,0,0,PP into empty net
+ANA,"Netward advance, goalie central",0,0,0,PP into empty net
+ANA,"Netward advance, goalie wide",0,0,0,PP into empty net
+ANA,Short finish after puck moved back,0,0,0,PP into empty net
+ANA,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+ANA,Wide lateral movement,0,0,0,PP into empty net
+BOS,Empty net,1,1,0,PP into empty net
+BOS,Long-range shot,0,0,0,PP into empty net
+BOS,"Netward advance, goalie central",0,0,0,PP into empty net
+BOS,"Netward advance, goalie wide",0,0,0,PP into empty net
+BOS,Short finish after puck moved back,0,0,0,PP into empty net
+BOS,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+BOS,Wide lateral movement,0,0,0,PP into empty net
+BUF,Empty net,0,0,0,PP into empty net
+BUF,Long-range shot,0,0,0,PP into empty net
+BUF,"Netward advance, goalie central",0,0,0,PP into empty net
+BUF,"Netward advance, goalie wide",0,0,0,PP into empty net
+BUF,Short finish after puck moved back,0,0,0,PP into empty net
+BUF,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+BUF,Wide lateral movement,0,0,0,PP into empty net
+CAR,Empty net,1,0,1,PP into empty net
+CAR,Long-range shot,0,0,0,PP into empty net
+CAR,"Netward advance, goalie central",0,0,0,PP into empty net
+CAR,"Netward advance, goalie wide",0,0,0,PP into empty net
+CAR,Short finish after puck moved back,0,0,0,PP into empty net
+CAR,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+CAR,Wide lateral movement,0,0,0,PP into empty net
+CBJ,Empty net,0,0,0,PP into empty net
+CBJ,Long-range shot,0,0,0,PP into empty net
+CBJ,"Netward advance, goalie central",0,0,0,PP into empty net
+CBJ,"Netward advance, goalie wide",0,0,0,PP into empty net
+CBJ,Short finish after puck moved back,0,0,0,PP into empty net
+CBJ,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+CBJ,Wide lateral movement,0,0,0,PP into empty net
+CGY,Empty net,0,0,0,PP into empty net
+CGY,Long-range shot,0,0,0,PP into empty net
+CGY,"Netward advance, goalie central",0,0,0,PP into empty net
+CGY,"Netward advance, goalie wide",0,0,0,PP into empty net
+CGY,Short finish after puck moved back,0,0,0,PP into empty net
+CGY,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+CGY,Wide lateral movement,0,0,0,PP into empty net
+CHI,Empty net,0,0,0,PP into empty net
+CHI,Long-range shot,0,0,0,PP into empty net
+CHI,"Netward advance, goalie central",0,0,0,PP into empty net
+CHI,"Netward advance, goalie wide",0,0,0,PP into empty net
+CHI,Short finish after puck moved back,0,0,0,PP into empty net
+CHI,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+CHI,Wide lateral movement,0,0,0,PP into empty net
+COL,Empty net,1,0,1,PP into empty net
+COL,Long-range shot,0,0,0,PP into empty net
+COL,"Netward advance, goalie central",0,0,0,PP into empty net
+COL,"Netward advance, goalie wide",0,0,0,PP into empty net
+COL,Short finish after puck moved back,0,0,0,PP into empty net
+COL,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+COL,Wide lateral movement,0,0,0,PP into empty net
+DAL,Empty net,0,0,0,PP into empty net
+DAL,Long-range shot,0,0,0,PP into empty net
+DAL,"Netward advance, goalie central",0,0,0,PP into empty net
+DAL,"Netward advance, goalie wide",0,0,0,PP into empty net
+DAL,Short finish after puck moved back,0,0,0,PP into empty net
+DAL,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+DAL,Wide lateral movement,0,0,0,PP into empty net
+DET,Empty net,0,0,0,PP into empty net
+DET,Long-range shot,0,0,0,PP into empty net
+DET,"Netward advance, goalie central",0,0,0,PP into empty net
+DET,"Netward advance, goalie wide",0,0,0,PP into empty net
+DET,Short finish after puck moved back,0,0,0,PP into empty net
+DET,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+DET,Wide lateral movement,0,0,0,PP into empty net
+EDM,Empty net,0,0,0,PP into empty net
+EDM,Long-range shot,0,0,0,PP into empty net
+EDM,"Netward advance, goalie central",0,0,0,PP into empty net
+EDM,"Netward advance, goalie wide",0,0,0,PP into empty net
+EDM,Short finish after puck moved back,0,0,0,PP into empty net
+EDM,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+EDM,Wide lateral movement,0,0,0,PP into empty net
+FLA,Empty net,0,0,0,PP into empty net
+FLA,Long-range shot,0,0,0,PP into empty net
+FLA,"Netward advance, goalie central",0,0,0,PP into empty net
+FLA,"Netward advance, goalie wide",0,0,0,PP into empty net
+FLA,Short finish after puck moved back,0,0,0,PP into empty net
+FLA,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+FLA,Wide lateral movement,0,0,0,PP into empty net
+LAK,Empty net,1,1,0,PP into empty net
+LAK,Long-range shot,0,0,0,PP into empty net
+LAK,"Netward advance, goalie central",0,0,0,PP into empty net
+LAK,"Netward advance, goalie wide",0,0,0,PP into empty net
+LAK,Short finish after puck moved back,0,0,0,PP into empty net
+LAK,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+LAK,Wide lateral movement,0,0,0,PP into empty net
+MIN,Empty net,0,1,-1,PP into empty net
+MIN,Long-range shot,0,0,0,PP into empty net
+MIN,"Netward advance, goalie central",0,0,0,PP into empty net
+MIN,"Netward advance, goalie wide",0,0,0,PP into empty net
+MIN,Short finish after puck moved back,0,0,0,PP into empty net
+MIN,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+MIN,Wide lateral movement,0,0,0,PP into empty net
+MTL,Empty net,0,0,0,PP into empty net
+MTL,Long-range shot,0,0,0,PP into empty net
+MTL,"Netward advance, goalie central",0,0,0,PP into empty net
+MTL,"Netward advance, goalie wide",0,0,0,PP into empty net
+MTL,Short finish after puck moved back,0,0,0,PP into empty net
+MTL,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+MTL,Wide lateral movement,0,0,0,PP into empty net
+NJD,Empty net,0,0,0,PP into empty net
+NJD,Long-range shot,0,0,0,PP into empty net
+NJD,"Netward advance, goalie central",0,0,0,PP into empty net
+NJD,"Netward advance, goalie wide",0,0,0,PP into empty net
+NJD,Short finish after puck moved back,0,0,0,PP into empty net
+NJD,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+NJD,Wide lateral movement,0,0,0,PP into empty net
+NSH,Empty net,0,0,0,PP into empty net
+NSH,Long-range shot,0,0,0,PP into empty net
+NSH,"Netward advance, goalie central",0,0,0,PP into empty net
+NSH,"Netward advance, goalie wide",0,0,0,PP into empty net
+NSH,Short finish after puck moved back,0,0,0,PP into empty net
+NSH,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+NSH,Wide lateral movement,0,0,0,PP into empty net
+NYI,Empty net,0,0,0,PP into empty net
+NYI,Long-range shot,0,0,0,PP into empty net
+NYI,"Netward advance, goalie central",0,0,0,PP into empty net
+NYI,"Netward advance, goalie wide",0,0,0,PP into empty net
+NYI,Short finish after puck moved back,0,0,0,PP into empty net
+NYI,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+NYI,Wide lateral movement,0,0,0,PP into empty net
+NYR,Empty net,0,0,0,PP into empty net
+NYR,Long-range shot,0,0,0,PP into empty net
+NYR,"Netward advance, goalie central",0,0,0,PP into empty net
+NYR,"Netward advance, goalie wide",0,0,0,PP into empty net
+NYR,Short finish after puck moved back,0,0,0,PP into empty net
+NYR,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+NYR,Wide lateral movement,0,0,0,PP into empty net
+OTT,Empty net,0,1,-1,PP into empty net
+OTT,Long-range shot,0,0,0,PP into empty net
+OTT,"Netward advance, goalie central",0,0,0,PP into empty net
+OTT,"Netward advance, goalie wide",0,0,0,PP into empty net
+OTT,Short finish after puck moved back,0,0,0,PP into empty net
+OTT,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+OTT,Wide lateral movement,0,0,0,PP into empty net
+PHI,Empty net,0,0,0,PP into empty net
+PHI,Long-range shot,0,0,0,PP into empty net
+PHI,"Netward advance, goalie central",0,0,0,PP into empty net
+PHI,"Netward advance, goalie wide",0,0,0,PP into empty net
+PHI,Short finish after puck moved back,0,0,0,PP into empty net
+PHI,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+PHI,Wide lateral movement,0,0,0,PP into empty net
+PIT,Empty net,0,0,0,PP into empty net
+PIT,Long-range shot,0,0,0,PP into empty net
+PIT,"Netward advance, goalie central",0,0,0,PP into empty net
+PIT,"Netward advance, goalie wide",0,0,0,PP into empty net
+PIT,Short finish after puck moved back,0,0,0,PP into empty net
+PIT,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+PIT,Wide lateral movement,0,0,0,PP into empty net
+SEA,Empty net,0,2,-2,PP into empty net
+SEA,Long-range shot,0,0,0,PP into empty net
+SEA,"Netward advance, goalie central",0,0,0,PP into empty net
+SEA,"Netward advance, goalie wide",0,0,0,PP into empty net
+SEA,Short finish after puck moved back,0,0,0,PP into empty net
+SEA,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+SEA,Wide lateral movement,0,0,0,PP into empty net
+SJS,Empty net,0,0,0,PP into empty net
+SJS,Long-range shot,0,0,0,PP into empty net
+SJS,"Netward advance, goalie central",0,0,0,PP into empty net
+SJS,"Netward advance, goalie wide",0,0,0,PP into empty net
+SJS,Short finish after puck moved back,0,0,0,PP into empty net
+SJS,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+SJS,Wide lateral movement,0,0,0,PP into empty net
+STL,Empty net,1,0,1,PP into empty net
+STL,Long-range shot,0,0,0,PP into empty net
+STL,"Netward advance, goalie central",0,0,0,PP into empty net
+STL,"Netward advance, goalie wide",0,0,0,PP into empty net
+STL,Short finish after puck moved back,0,0,0,PP into empty net
+STL,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+STL,Wide lateral movement,0,0,0,PP into empty net
+TBL,Empty net,1,0,1,PP into empty net
+TBL,Long-range shot,0,0,0,PP into empty net
+TBL,"Netward advance, goalie central",0,0,0,PP into empty net
+TBL,"Netward advance, goalie wide",0,0,0,PP into empty net
+TBL,Short finish after puck moved back,0,0,0,PP into empty net
+TBL,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+TBL,Wide lateral movement,0,0,0,PP into empty net
+TOR,Empty net,1,0,1,PP into empty net
+TOR,Long-range shot,0,0,0,PP into empty net
+TOR,"Netward advance, goalie central",0,0,0,PP into empty net
+TOR,"Netward advance, goalie wide",0,0,0,PP into empty net
+TOR,Short finish after puck moved back,0,0,0,PP into empty net
+TOR,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+TOR,Wide lateral movement,0,0,0,PP into empty net
+UTA,Empty net,0,0,0,PP into empty net
+UTA,Long-range shot,0,0,0,PP into empty net
+UTA,"Netward advance, goalie central",0,0,0,PP into empty net
+UTA,"Netward advance, goalie wide",0,0,0,PP into empty net
+UTA,Short finish after puck moved back,0,0,0,PP into empty net
+UTA,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+UTA,Wide lateral movement,0,0,0,PP into empty net
+VAN,Empty net,0,2,-2,PP into empty net
+VAN,Long-range shot,0,0,0,PP into empty net
+VAN,"Netward advance, goalie central",0,0,0,PP into empty net
+VAN,"Netward advance, goalie wide",0,0,0,PP into empty net
+VAN,Short finish after puck moved back,0,0,0,PP into empty net
+VAN,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+VAN,Wide lateral movement,0,0,0,PP into empty net
+VGK,Empty net,0,0,0,PP into empty net
+VGK,Long-range shot,0,0,0,PP into empty net
+VGK,"Netward advance, goalie central",0,0,0,PP into empty net
+VGK,"Netward advance, goalie wide",0,0,0,PP into empty net
+VGK,Short finish after puck moved back,0,0,0,PP into empty net
+VGK,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+VGK,Wide lateral movement,0,0,0,PP into empty net
+WPG,Empty net,0,0,0,PP into empty net
+WPG,Long-range shot,0,0,0,PP into empty net
+WPG,"Netward advance, goalie central",0,0,0,PP into empty net
+WPG,"Netward advance, goalie wide",0,0,0,PP into empty net
+WPG,Short finish after puck moved back,0,0,0,PP into empty net
+WPG,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+WPG,Wide lateral movement,0,0,0,PP into empty net
+WSH,Empty net,1,0,1,PP into empty net
+WSH,Long-range shot,0,0,0,PP into empty net
+WSH,"Netward advance, goalie central",0,0,0,PP into empty net
+WSH,"Netward advance, goalie wide",0,0,0,PP into empty net
+WSH,Short finish after puck moved back,0,0,0,PP into empty net
+WSH,Tracking insufficient or ambiguous,0,0,0,PP into empty net
+WSH,Wide lateral movement,0,0,0,PP into empty net
+ANA,Empty net,0,0,0,5v5 beyond 10s of draw
+ANA,Long-range shot,15,23,-8,5v5 beyond 10s of draw
+ANA,"Netward advance, goalie central",26,42,-16,5v5 beyond 10s of draw
+ANA,"Netward advance, goalie wide",42,42,0,5v5 beyond 10s of draw
+ANA,Short finish after puck moved back,33,29,4,5v5 beyond 10s of draw
+ANA,Tracking insufficient or ambiguous,8,13,-5,5v5 beyond 10s of draw
+ANA,Wide lateral movement,34,25,9,5v5 beyond 10s of draw
+BOS,Empty net,0,0,0,5v5 beyond 10s of draw
+BOS,Long-range shot,18,22,-4,5v5 beyond 10s of draw
+BOS,"Netward advance, goalie central",29,39,-10,5v5 beyond 10s of draw
+BOS,"Netward advance, goalie wide",36,25,11,5v5 beyond 10s of draw
+BOS,Short finish after puck moved back,31,24,7,5v5 beyond 10s of draw
+BOS,Tracking insufficient or ambiguous,15,7,8,5v5 beyond 10s of draw
+BOS,Wide lateral movement,35,18,17,5v5 beyond 10s of draw
+BUF,Empty net,0,0,0,5v5 beyond 10s of draw
+BUF,Long-range shot,23,12,11,5v5 beyond 10s of draw
+BUF,"Netward advance, goalie central",38,28,10,5v5 beyond 10s of draw
+BUF,"Netward advance, goalie wide",49,43,6,5v5 beyond 10s of draw
+BUF,Short finish after puck moved back,23,24,-1,5v5 beyond 10s of draw
+BUF,Tracking insufficient or ambiguous,13,15,-2,5v5 beyond 10s of draw
+BUF,Wide lateral movement,29,23,6,5v5 beyond 10s of draw
+CAR,Empty net,0,0,0,5v5 beyond 10s of draw
+CAR,Long-range shot,18,12,6,5v5 beyond 10s of draw
+CAR,"Netward advance, goalie central",37,42,-5,5v5 beyond 10s of draw
+CAR,"Netward advance, goalie wide",36,33,3,5v5 beyond 10s of draw
+CAR,Short finish after puck moved back,28,28,0,5v5 beyond 10s of draw
+CAR,Tracking insufficient or ambiguous,14,20,-6,5v5 beyond 10s of draw
+CAR,Wide lateral movement,37,17,20,5v5 beyond 10s of draw
+CBJ,Empty net,0,0,0,5v5 beyond 10s of draw
+CBJ,Long-range shot,21,27,-6,5v5 beyond 10s of draw
+CBJ,"Netward advance, goalie central",37,33,4,5v5 beyond 10s of draw
+CBJ,"Netward advance, goalie wide",42,30,12,5v5 beyond 10s of draw
+CBJ,Short finish after puck moved back,29,29,0,5v5 beyond 10s of draw
+CBJ,Tracking insufficient or ambiguous,13,7,6,5v5 beyond 10s of draw
+CBJ,Wide lateral movement,21,22,-1,5v5 beyond 10s of draw
+CGY,Empty net,0,0,0,5v5 beyond 10s of draw
+CGY,Long-range shot,18,18,0,5v5 beyond 10s of draw
+CGY,"Netward advance, goalie central",30,34,-4,5v5 beyond 10s of draw
+CGY,"Netward advance, goalie wide",38,38,0,5v5 beyond 10s of draw
+CGY,Short finish after puck moved back,20,31,-11,5v5 beyond 10s of draw
+CGY,Tracking insufficient or ambiguous,12,12,0,5v5 beyond 10s of draw
+CGY,Wide lateral movement,12,34,-22,5v5 beyond 10s of draw
+CHI,Empty net,0,0,0,5v5 beyond 10s of draw
+CHI,Long-range shot,11,17,-6,5v5 beyond 10s of draw
+CHI,"Netward advance, goalie central",34,33,1,5v5 beyond 10s of draw
+CHI,"Netward advance, goalie wide",26,43,-17,5v5 beyond 10s of draw
+CHI,Short finish after puck moved back,29,30,-1,5v5 beyond 10s of draw
+CHI,Tracking insufficient or ambiguous,14,19,-5,5v5 beyond 10s of draw
+CHI,Wide lateral movement,23,38,-15,5v5 beyond 10s of draw
+COL,Empty net,0,0,0,5v5 beyond 10s of draw
+COL,Long-range shot,37,14,23,5v5 beyond 10s of draw
+COL,"Netward advance, goalie central",41,18,23,5v5 beyond 10s of draw
+COL,"Netward advance, goalie wide",37,37,0,5v5 beyond 10s of draw
+COL,Short finish after puck moved back,32,20,12,5v5 beyond 10s of draw
+COL,Tracking insufficient or ambiguous,11,14,-3,5v5 beyond 10s of draw
+COL,Wide lateral movement,43,12,31,5v5 beyond 10s of draw
+DAL,Empty net,0,0,0,5v5 beyond 10s of draw
+DAL,Long-range shot,17,11,6,5v5 beyond 10s of draw
+DAL,"Netward advance, goalie central",43,28,15,5v5 beyond 10s of draw
+DAL,"Netward advance, goalie wide",30,38,-8,5v5 beyond 10s of draw
+DAL,Short finish after puck moved back,31,15,16,5v5 beyond 10s of draw
+DAL,Tracking insufficient or ambiguous,16,12,4,5v5 beyond 10s of draw
+DAL,Wide lateral movement,19,25,-6,5v5 beyond 10s of draw
+DET,Empty net,0,0,0,5v5 beyond 10s of draw
+DET,Long-range shot,23,22,1,5v5 beyond 10s of draw
+DET,"Netward advance, goalie central",31,32,-1,5v5 beyond 10s of draw
+DET,"Netward advance, goalie wide",28,26,2,5v5 beyond 10s of draw
+DET,Short finish after puck moved back,28,36,-8,5v5 beyond 10s of draw
+DET,Tracking insufficient or ambiguous,9,8,1,5v5 beyond 10s of draw
+DET,Wide lateral movement,15,32,-17,5v5 beyond 10s of draw
+EDM,Empty net,0,0,0,5v5 beyond 10s of draw
+EDM,Long-range shot,18,15,3,5v5 beyond 10s of draw
+EDM,"Netward advance, goalie central",37,39,-2,5v5 beyond 10s of draw
+EDM,"Netward advance, goalie wide",32,43,-11,5v5 beyond 10s of draw
+EDM,Short finish after puck moved back,28,34,-6,5v5 beyond 10s of draw
+EDM,Tracking insufficient or ambiguous,19,15,4,5v5 beyond 10s of draw
+EDM,Wide lateral movement,23,26,-3,5v5 beyond 10s of draw
+FLA,Empty net,0,0,0,5v5 beyond 10s of draw
+FLA,Long-range shot,18,20,-2,5v5 beyond 10s of draw
+FLA,"Netward advance, goalie central",34,44,-10,5v5 beyond 10s of draw
+FLA,"Netward advance, goalie wide",34,26,8,5v5 beyond 10s of draw
+FLA,Short finish after puck moved back,38,37,1,5v5 beyond 10s of draw
+FLA,Tracking insufficient or ambiguous,7,10,-3,5v5 beyond 10s of draw
+FLA,Wide lateral movement,18,26,-8,5v5 beyond 10s of draw
+LAK,Empty net,0,0,0,5v5 beyond 10s of draw
+LAK,Long-range shot,18,18,0,5v5 beyond 10s of draw
+LAK,"Netward advance, goalie central",36,20,16,5v5 beyond 10s of draw
+LAK,"Netward advance, goalie wide",30,29,1,5v5 beyond 10s of draw
+LAK,Short finish after puck moved back,23,33,-10,5v5 beyond 10s of draw
+LAK,Tracking insufficient or ambiguous,11,10,1,5v5 beyond 10s of draw
+LAK,Wide lateral movement,22,18,4,5v5 beyond 10s of draw
+MIN,Empty net,0,0,0,5v5 beyond 10s of draw
+MIN,Long-range shot,18,19,-1,5v5 beyond 10s of draw
+MIN,"Netward advance, goalie central",21,24,-3,5v5 beyond 10s of draw
+MIN,"Netward advance, goalie wide",42,27,15,5v5 beyond 10s of draw
+MIN,Short finish after puck moved back,27,24,3,5v5 beyond 10s of draw
+MIN,Tracking insufficient or ambiguous,14,14,0,5v5 beyond 10s of draw
+MIN,Wide lateral movement,21,26,-5,5v5 beyond 10s of draw
+MTL,Empty net,0,0,0,5v5 beyond 10s of draw
+MTL,Long-range shot,30,13,17,5v5 beyond 10s of draw
+MTL,"Netward advance, goalie central",37,38,-1,5v5 beyond 10s of draw
+MTL,"Netward advance, goalie wide",42,28,14,5v5 beyond 10s of draw
+MTL,Short finish after puck moved back,24,34,-10,5v5 beyond 10s of draw
+MTL,Tracking insufficient or ambiguous,17,17,0,5v5 beyond 10s of draw
+MTL,Wide lateral movement,21,16,5,5v5 beyond 10s of draw
+NJD,Empty net,0,0,0,5v5 beyond 10s of draw
+NJD,Long-range shot,13,23,-10,5v5 beyond 10s of draw
+NJD,"Netward advance, goalie central",23,35,-12,5v5 beyond 10s of draw
+NJD,"Netward advance, goalie wide",32,38,-6,5v5 beyond 10s of draw
+NJD,Short finish after puck moved back,24,34,-10,5v5 beyond 10s of draw
+NJD,Tracking insufficient or ambiguous,16,19,-3,5v5 beyond 10s of draw
+NJD,Wide lateral movement,17,20,-3,5v5 beyond 10s of draw
+NSH,Empty net,0,0,0,5v5 beyond 10s of draw
+NSH,Long-range shot,18,26,-8,5v5 beyond 10s of draw
+NSH,"Netward advance, goalie central",21,36,-15,5v5 beyond 10s of draw
+NSH,"Netward advance, goalie wide",33,41,-8,5v5 beyond 10s of draw
+NSH,Short finish after puck moved back,36,25,11,5v5 beyond 10s of draw
+NSH,Tracking insufficient or ambiguous,16,13,3,5v5 beyond 10s of draw
+NSH,Wide lateral movement,12,28,-16,5v5 beyond 10s of draw
+NYI,Empty net,0,0,0,5v5 beyond 10s of draw
+NYI,Long-range shot,21,12,9,5v5 beyond 10s of draw
+NYI,"Netward advance, goalie central",20,31,-11,5v5 beyond 10s of draw
+NYI,"Netward advance, goalie wide",32,28,4,5v5 beyond 10s of draw
+NYI,Short finish after puck moved back,20,33,-13,5v5 beyond 10s of draw
+NYI,Tracking insufficient or ambiguous,12,14,-2,5v5 beyond 10s of draw
+NYI,Wide lateral movement,26,27,-1,5v5 beyond 10s of draw
+NYR,Empty net,0,0,0,5v5 beyond 10s of draw
+NYR,Long-range shot,21,17,4,5v5 beyond 10s of draw
+NYR,"Netward advance, goalie central",32,28,4,5v5 beyond 10s of draw
+NYR,"Netward advance, goalie wide",28,34,-6,5v5 beyond 10s of draw
+NYR,Short finish after puck moved back,26,28,-2,5v5 beyond 10s of draw
+NYR,Tracking insufficient or ambiguous,9,10,-1,5v5 beyond 10s of draw
+NYR,Wide lateral movement,27,25,2,5v5 beyond 10s of draw
+OTT,Empty net,0,0,0,5v5 beyond 10s of draw
+OTT,Long-range shot,21,18,3,5v5 beyond 10s of draw
+OTT,"Netward advance, goalie central",28,31,-3,5v5 beyond 10s of draw
+OTT,"Netward advance, goalie wide",30,39,-9,5v5 beyond 10s of draw
+OTT,Short finish after puck moved back,43,32,11,5v5 beyond 10s of draw
+OTT,Tracking insufficient or ambiguous,16,12,4,5v5 beyond 10s of draw
+OTT,Wide lateral movement,22,23,-1,5v5 beyond 10s of draw
+PHI,Empty net,0,0,0,5v5 beyond 10s of draw
+PHI,Long-range shot,18,16,2,5v5 beyond 10s of draw
+PHI,"Netward advance, goalie central",28,31,-3,5v5 beyond 10s of draw
+PHI,"Netward advance, goalie wide",34,26,8,5v5 beyond 10s of draw
+PHI,Short finish after puck moved back,36,31,5,5v5 beyond 10s of draw
+PHI,Tracking insufficient or ambiguous,12,10,2,5v5 beyond 10s of draw
+PHI,Wide lateral movement,26,22,4,5v5 beyond 10s of draw
+PIT,Empty net,0,0,0,5v5 beyond 10s of draw
+PIT,Long-range shot,25,25,0,5v5 beyond 10s of draw
+PIT,"Netward advance, goalie central",44,38,6,5v5 beyond 10s of draw
+PIT,"Netward advance, goalie wide",41,31,10,5v5 beyond 10s of draw
+PIT,Short finish after puck moved back,26,25,1,5v5 beyond 10s of draw
+PIT,Tracking insufficient or ambiguous,12,16,-4,5v5 beyond 10s of draw
+PIT,Wide lateral movement,31,27,4,5v5 beyond 10s of draw
+SEA,Empty net,0,0,0,5v5 beyond 10s of draw
+SEA,Long-range shot,23,14,9,5v5 beyond 10s of draw
+SEA,"Netward advance, goalie central",32,27,5,5v5 beyond 10s of draw
+SEA,"Netward advance, goalie wide",29,40,-11,5v5 beyond 10s of draw
+SEA,Short finish after puck moved back,26,32,-6,5v5 beyond 10s of draw
+SEA,Tracking insufficient or ambiguous,8,3,5,5v5 beyond 10s of draw
+SEA,Wide lateral movement,27,30,-3,5v5 beyond 10s of draw
+SJS,Empty net,0,0,0,5v5 beyond 10s of draw
+SJS,Long-range shot,10,26,-16,5v5 beyond 10s of draw
+SJS,"Netward advance, goalie central",41,28,13,5v5 beyond 10s of draw
+SJS,"Netward advance, goalie wide",22,44,-22,5v5 beyond 10s of draw
+SJS,Short finish after puck moved back,36,27,9,5v5 beyond 10s of draw
+SJS,Tracking insufficient or ambiguous,17,12,5,5v5 beyond 10s of draw
+SJS,Wide lateral movement,18,35,-17,5v5 beyond 10s of draw
+STL,Empty net,0,0,0,5v5 beyond 10s of draw
+STL,Long-range shot,15,18,-3,5v5 beyond 10s of draw
+STL,"Netward advance, goalie central",32,35,-3,5v5 beyond 10s of draw
+STL,"Netward advance, goalie wide",37,44,-7,5v5 beyond 10s of draw
+STL,Short finish after puck moved back,33,29,4,5v5 beyond 10s of draw
+STL,Tracking insufficient or ambiguous,12,10,2,5v5 beyond 10s of draw
+STL,Wide lateral movement,28,23,5,5v5 beyond 10s of draw
+TBL,Empty net,0,0,0,5v5 beyond 10s of draw
+TBL,Long-range shot,18,21,-3,5v5 beyond 10s of draw
+TBL,"Netward advance, goalie central",42,32,10,5v5 beyond 10s of draw
+TBL,"Netward advance, goalie wide",33,33,0,5v5 beyond 10s of draw
+TBL,Short finish after puck moved back,46,23,23,5v5 beyond 10s of draw
+TBL,Tracking insufficient or ambiguous,12,10,2,5v5 beyond 10s of draw
+TBL,Wide lateral movement,33,21,12,5v5 beyond 10s of draw
+TOR,Empty net,0,0,0,5v5 beyond 10s of draw
+TOR,Long-range shot,17,25,-8,5v5 beyond 10s of draw
+TOR,"Netward advance, goalie central",36,42,-6,5v5 beyond 10s of draw
+TOR,"Netward advance, goalie wide",33,38,-5,5v5 beyond 10s of draw
+TOR,Short finish after puck moved back,38,32,6,5v5 beyond 10s of draw
+TOR,Tracking insufficient or ambiguous,11,17,-6,5v5 beyond 10s of draw
+TOR,Wide lateral movement,21,32,-11,5v5 beyond 10s of draw
+UTA,Empty net,0,0,0,5v5 beyond 10s of draw
+UTA,Long-range shot,18,10,8,5v5 beyond 10s of draw
+UTA,"Netward advance, goalie central",34,34,0,5v5 beyond 10s of draw
+UTA,"Netward advance, goalie wide",34,33,1,5v5 beyond 10s of draw
+UTA,Short finish after puck moved back,30,35,-5,5v5 beyond 10s of draw
+UTA,Tracking insufficient or ambiguous,15,11,4,5v5 beyond 10s of draw
+UTA,Wide lateral movement,37,25,12,5v5 beyond 10s of draw
+VAN,Empty net,0,0,0,5v5 beyond 10s of draw
+VAN,Long-range shot,10,20,-10,5v5 beyond 10s of draw
+VAN,"Netward advance, goalie central",33,35,-2,5v5 beyond 10s of draw
+VAN,"Netward advance, goalie wide",29,38,-9,5v5 beyond 10s of draw
+VAN,Short finish after puck moved back,20,42,-22,5v5 beyond 10s of draw
+VAN,Tracking insufficient or ambiguous,10,19,-9,5v5 beyond 10s of draw
+VAN,Wide lateral movement,18,39,-21,5v5 beyond 10s of draw
+VGK,Empty net,0,0,0,5v5 beyond 10s of draw
+VGK,Long-range shot,8,19,-11,5v5 beyond 10s of draw
+VGK,"Netward advance, goalie central",37,32,5,5v5 beyond 10s of draw
+VGK,"Netward advance, goalie wide",40,31,9,5v5 beyond 10s of draw
+VGK,Short finish after puck moved back,31,24,7,5v5 beyond 10s of draw
+VGK,Tracking insufficient or ambiguous,16,21,-5,5v5 beyond 10s of draw
+VGK,Wide lateral movement,29,34,-5,5v5 beyond 10s of draw
+WPG,Empty net,0,0,0,5v5 beyond 10s of draw
+WPG,Long-range shot,16,25,-9,5v5 beyond 10s of draw
+WPG,"Netward advance, goalie central",30,34,-4,5v5 beyond 10s of draw
+WPG,"Netward advance, goalie wide",32,33,-1,5v5 beyond 10s of draw
+WPG,Short finish after puck moved back,23,35,-12,5v5 beyond 10s of draw
+WPG,Tracking insufficient or ambiguous,8,12,-4,5v5 beyond 10s of draw
+WPG,Wide lateral movement,32,20,12,5v5 beyond 10s of draw
+WSH,Empty net,0,0,0,5v5 beyond 10s of draw
+WSH,Long-range shot,22,19,3,5v5 beyond 10s of draw
+WSH,"Netward advance, goalie central",37,38,-1,5v5 beyond 10s of draw
+WSH,"Netward advance, goalie wide",29,13,16,5v5 beyond 10s of draw
+WSH,Short finish after puck moved back,28,31,-3,5v5 beyond 10s of draw
+WSH,Tracking insufficient or ambiguous,20,13,7,5v5 beyond 10s of draw
+WSH,Wide lateral movement,30,18,12,5v5 beyond 10s of draw

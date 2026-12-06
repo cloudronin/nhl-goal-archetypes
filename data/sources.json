@@ -1,0 +1,30 @@
+{
+  "pbp.parquet": {
+    "url": "https://huggingface.co/datasets/RentoSaijo/NHL_DB/resolve/3106adec4df1933dbef4f8bb6d3675504b7a6fa7/data/game/pbps/gc/NHL_PBPS_GC_20252026.parquet",
+    "sha256": "9501b3f6e7e3faf39f4734735da79a492bc00d1b3e291dea818d7aeff4ee9e88"
+  },
+  "nhlreplays.parquet": {
+    "url": "https://huggingface.co/datasets/RentoSaijo/NHL_DB/resolve/3106adec4df1933dbef4f8bb6d3675504b7a6fa7/data/event/replays/NHL_REPLAYS_20252026.parquet",
+    "sha256": "4ae08e77b55862c210d49c17794157682395b74f9748b687c8744d5b86069059"
+  },
+  "nhlshots.zip": {
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2025.zip",
+    "sha256": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19"
+  },
+  "goal-status.csv": {
+    "url": "https://raw.githubusercontent.com/RentoSaijo/NHL_ScreenAssists/0dc56c93c8dd978200ca2ae830fde5e48832aac5/docs/data/goal-status.csv",
+    "sha256": "4b4463013a06014cab8ccad2302f34f2f52ed1ac1de39b3daaee262c6f04f822"
+  },
+  "screen-assists.csv": {
+    "url": "https://raw.githubusercontent.com/RentoSaijo/NHL_ScreenAssists/0dc56c93c8dd978200ca2ae830fde5e48832aac5/docs/data/screen-assists.csv",
+    "sha256": "e755be185cdc3c1066df3a63d88e72b30485787027ed7763b5282c06fc7736cd"
+  },
+  "ppverify.json": {
+    "url": "https://api.nhle.com/stats/rest/en/team/powerplay?cayenneExp=seasonId%3D20252026%20and%20gameTypeId%3D2",
+    "sha256": "d484ccc60c18a3eb73aff5a16e72cc36d776aac00121992c49c20f9f5ab3c5cc"
+  },
+  "pkverify.json": {
+    "url": "https://api.nhle.com/stats/rest/en/team/penaltykill?cayenneExp=seasonId%3D20252026%20and%20gameTypeId%3D2",
+    "sha256": "ecf355c24b75c49346a9e23c8693e6517b43612c54b2cb1a9d2c54c28e9fe411"
+  }
+}
